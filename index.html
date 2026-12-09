@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ViRav Studio — Digital products for creators and small businesses</title>
+<meta name="description" content="Website templates and digital tools from ViRav Studio. Instant download, commercial licenses and clear guides.">
+<meta property="og:title" content="ViRav Studio — Digital products for creators and small businesses"><meta property="og:description" content="Website templates and digital tools from ViRav Studio. Instant download, commercial licenses and clear guides."><meta property="og:image" content="https://chowon-won.github.io/MyWebsite-/assets/img/store-cover.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><i></i>ViRav Studio</a>
+<nav class="menu"><a href="index.html#products">Products</a><a href="affiliates.html">Affiliates</a><a href="mailto:virav.soporte@gmail.com">Support</a></nav></div></header>
+<section class="hero"><div class="wrap">
+  <span class="tag">Digital products · Instant download</span>
+  <h1 style="margin-top:18px;max-width:820px">Tools that help you <span class="serif">launch faster</span>.</h1>
+  <p class="lead">Templates and digital products for freelancers, creators and small businesses. Each one comes with clear guides, a commercial license and a refund guarantee.</p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="#products">Browse products</a><a class="btn light" href="affiliates.html">Become an affiliate</a></div>
+  <div class="pills"><span class="tag mint">Secure checkout by Digistore24</span><span class="tag peach">Instant delivery</span><span class="tag sky">Money-back guarantee</span></div>
+</div></section>
+
+<section id="products" style="padding-top:20px"><div class="wrap">
+  <h2>Products</h2>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid">
+    <noscript><a class="pcard" href="products/50-website-templates/"><div class="ph"><img src="products/50-website-templates/img/card.png" alt="50 Premium Responsive Website Templates"></div><div class="bd"><h3>50 Premium Responsive Website Templates</h3><div class="ft"><span class="pr">$69.99</span><span class="go">View product →</span></div></div></a></noscript>
+  </div>
+</div></section>
+
+<section style="padding-top:20px"><div class="wrap cards3">
+  <div class="box"><div class="ico c1">⚡</div><h3>Instant download</h3><p>Get your files right after payment on the order confirmation page and by email.</p></div>
+  <div class="box"><div class="ico c2">✓</div><h3>Commercial license</h3><p>Use our templates in your own and your clients' projects, as stated on each product page.</p></div>
+  <div class="box"><div class="ico c3">↺</div><h3>Refund guarantee</h3><p>Every product has a money-back period, shown on its page and handled by Digistore24.</p></div>
+</div></section>
+<script src="assets/products.js"></script>
+<script>
+(function(){
+  var list=window.PRODUCTS||[], grid=document.getElementById('grid'), fl=document.getElementById('filters');
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  var cats=['All'];list.forEach(function(p){if(cats.indexOf(p.category)<0)cats.push(p.category)});
+  function render(cat){
+    var items=list.filter(function(p){return cat==='All'||p.category===cat});
+    grid.innerHTML=items.map(function(p){return '<a class="pcard" href="'+esc(p.url)+'"><div class="ph"><img src="'+esc(p.image)+'" alt="'+esc(p.name)+'" loading="lazy"></div><div class="bd">'+(p.badge?'<span class="tag" style="align-self:flex-start">'+esc(p.badge)+'</span>':'')+'<h3>'+esc(p.name)+'</h3><p>'+esc(p.tagline)+'</p><div class="ft"><span class="pr">$'+esc(p.price)+'</span><span class="go">View product →</span></div></div></a>'}).join('')
+      + '<div class="soon"><div><b style="color:var(--ink)">More products coming soon</b><br>New templates and tools are added regularly.</div></div>';
+  }
+  if(cats.length>2){fl.innerHTML=cats.map(function(c,i){return '<button type="button" class="chip'+(i?'':' on')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>'}).join('');
+    fl.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;[].forEach.call(fl.children,function(x){x.classList.toggle('on',x===b)});render(b.getAttribute('data-c'))});}
+  else fl.style.display='none';
+  render('All');
+})();
+</script>
+<footer><div class="wrap">
+  <div class="row"><a href="index.html">Store</a><a href="affiliates.html">Affiliates</a><a href="imprint.html">Legal notice</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms &amp; refunds</a><a href="mailto:virav.soporte@gmail.com">virav.soporte@gmail.com</a></div>
+  <!-- ===== DIGISTORE24 SALES PAGE FOOTER: paste the footer code from your Digistore24 account here ===== -->
+  <div class="ds24"></div>
+  <p>Our order process is conducted by our online reseller Digistore24.com. Digistore24 is the authorized retailer of our products. Payment, invoicing and billing support are handled by Digistore24.</p>
+  <p>© <span class="yr">2026</span> ViRav Studio. All rights reserved.</p>
+</div></footer>
+<script>document.querySelectorAll('.yr').forEach(function(e){e.textContent=new Date().getFullYear()});</script>
+</body></html>

@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haven Realty — Find the place you&#x27;ll love coming home to.</title>
+  <meta name="description" content="Local agents, honest advice and hundreds of homes for sale and rent. Let&#x27;s find your next chapter together.">
+  <meta name="theme-color" content="#14532d">
+  <!-- Open Graph (social sharing preview) -->
+  <meta property="og:title" content="Haven Realty">
+  <meta property="og:description" content="Local agents, honest advice and hundreds of homes for sale and rent. Let&#x27;s find your next chapter together.">
+  <meta property="og:image" content="assets/img/hero.svg">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>/* ==========================================================
+   Haven Realty — Website template
+   Part of The Ultimate 50 Website Bundle
+   Edit the variables below to re-brand the whole site.
+   ========================================================== */
+:root{
+  --p: #14532d;            /* primary brand color   */
+  --a: #d4a373;            /* accent color          */
+  --pt: #14532d;          /* primary used as text  */
+  --on-p: #ffffff;       /* text on primary       */
+  --on-a: #111111;       /* text on accent        */
+  --bg: #ffffff;          /* page background       */
+  --surface: #f6f8f7;   /* cards / panels        */
+  --surface2: #e5ece8; /* icon backgrounds      */
+  --text: #0f1729;
+  --muted: #586276;
+  --border: #d7e2db;
+  --cta-from: #14532d;
+  --cta-to: #7e7f54;
+  --on-cta: #ffffff;
+  --p-rgb: 20,83,45;
+  --a-rgb: 212,163,115;
+  --bg-rgb: 255,255,255;
+  --p-surf: #b2c6ba;
+  --r: 18px;          /* corner radius         */
+  --btn-r: 999px;
+  --fh: 'Outfit';        /* heading font          */
+  --fb: 'Inter';        /* body font             */
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,a{-webkit-tap-highlight-color:transparent}
+body{font-family:var(--fb),system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:16.5px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3,h4{font-family:var(--fh),Georgia,serif;line-height:1.1;font-weight:700;letter-spacing:-.02em}
+.container{width:min(1200px,92%);margin-inline:auto}
+section{padding:110px 0;position:relative}
+.icon{width:1.25em;height:1.25em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--pt)}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.sec-head{max-width:680px;margin-bottom:56px}
+.sec-head.center{text-align:center;margin-inline:auto}
+.sec-head.center .eyebrow::after{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.sec-head h2{font-size:clamp(2rem,4.2vw,3.1rem);margin:.7rem 0 1rem}
+.sec-head p{color:var(--muted);font-size:1.08rem}
+.hl{font-style:normal;color:var(--pt)}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.95rem 1.65rem;border-radius:var(--btn-r);background:var(--p);color:var(--on-p);font-weight:600;border:2px solid var(--p);transition:transform .2s,box-shadow .25s,background .2s,color .2s;cursor:pointer;font-family:inherit;font-size:1rem;line-height:1.2;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px var(--p)}
+.btn .icon{width:18px;height:18px}
+.btn-ghost{background:transparent;color:var(--text);border-color:var(--border)}
+.btn-ghost:hover{border-color:var(--p);color:var(--pt);box-shadow:none}
+.btn-sm{padding:.62rem 1.15rem;font-size:.92rem}
+.btn-block{width:100%}
+
+/* ---------- Navigation ---------- */
+.nav{position:fixed;inset:0 0 auto;z-index:50;padding:18px 0;transition:background .3s,box-shadow .3s,padding .3s}
+.nav.scrolled{background:rgba(var(--bg-rgb),0.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--border);padding:10px 0}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.brand{display:flex;align-items:center;gap:.65rem;font-family:var(--fh);font-weight:700;font-size:1.3rem;letter-spacing:-.01em}
+.brand-mark{width:40px;height:40px;border-radius:calc(var(--r) * .6 + 4px);display:grid;place-items:center;background:var(--p);color:var(--on-p)}
+.brand-mark .icon{width:21px;height:21px}
+.nav-links{display:flex;align-items:center;gap:1.9rem;font-weight:500;font-size:.95rem}
+.nav-links a:not(.btn){opacity:.82;transition:opacity .2s,color .2s;position:relative}
+.nav-links a:not(.btn):hover,.nav-links a.active{opacity:1;color:var(--pt)}
+.nav-toggle{display:none;background:none;border:0;color:inherit;cursor:pointer;width:44px;height:44px;border-radius:10px}
+.nav-toggle .icon{width:26px;height:26px}
+
+/* ---------- Hero (shared) ---------- */
+.hero{padding:170px 0 110px;overflow:hidden}
+.hero h1{overflow-wrap:break-word;font-size:clamp(2.4rem,5.6vw,4.7rem);margin:1.1rem 0 1.4rem}
+.hero .lead{font-size:1.18rem;color:var(--muted);max-width:560px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.2rem}
+.hero-media{position:relative}
+.hero-grid > *,.ed-grid > *,.about-grid > *,.contact-grid > *,.faq-grid > *{min-width:0}
+.hero-media img{border-radius:var(--r);width:100%;object-fit:cover}
+.float-card{position:absolute;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:calc(var(--r) * .7 + 6px);padding:14px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 24px 50px -18px rgba(0,0,0,.28);font-size:.88rem;line-height:1.3;animation:floaty 6s ease-in-out infinite;z-index:2}
+.float-card b{display:block;font-size:1.15rem;font-family:var(--fh)}
+.float-card small{color:var(--muted)}
+.float-card .fi{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--surface2);color:var(--pt)}
+.fc-1{left:-28px;bottom:48px}
+.fc-2{right:-22px;top:40px;animation-delay:-3s}
+@keyframes floaty{50%{transform:translateY(-10px)}}
+.trust{display:flex;align-items:center;gap:14px;margin-top:2.4rem;font-size:.92rem;color:var(--muted)}
+.avatars{display:flex}
+.avatars span{width:38px;height:38px;border-radius:50%;border:3px solid var(--bg);margin-left:-10px;display:grid;place-items:center;font-size:.72rem;font-weight:700;color:#fff}
+.avatars span:first-child{margin-left:0}
+.avatars span:nth-child(1){background:var(--p);color:var(--on-p)}
+.avatars span:nth-child(2){background:var(--a);color:var(--on-a)}
+.avatars span:nth-child(3){background:var(--text);color:var(--bg)}
+.stars{color:#f5b301;display:inline-flex;gap:2px}
+.stars .icon{fill:currentColor;width:16px;height:16px;stroke-width:1}
+.trust .stars{display:flex;margin-bottom:2px}
+
+/* ---------- Marquee ---------- */
+.marquee{overflow:hidden;padding:22px 0;border-block:1px solid var(--border);background:var(--surface)}
+.marquee-track{display:flex;width:max-content;animation:marq 40s linear infinite}
+.marquee-track span{display:flex;align-items:center;gap:40px;padding-right:40px;font-family:var(--fh);font-size:1.45rem;font-weight:700;white-space:nowrap}
+.marquee-track span .icon{color:var(--pt);width:22px;height:22px}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ---------- Cards / Services ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:34px 30px;transition:transform .3s,box-shadow .3s,border-color .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -32px rgba(var(--p-rgb),0.55);border-color:var(--p)}
+.card .ic{width:56px;height:56px;border-radius:calc(var(--r) * .6 + 4px);display:grid;place-items:center;background:var(--surface2);color:var(--pt);margin-bottom:22px}
+.card .ic .icon{width:26px;height:26px}
+.card .num{display:none}
+.card h3{font-size:1.28rem;margin-bottom:.6rem}
+.card p{color:var(--muted)}
+.card .more{display:inline-flex;gap:6px;align-items:center;margin-top:18px;font-weight:600;color:var(--pt);font-size:.92rem}
+.card .more .icon{width:16px;height:16px;transition:transform .2s}
+.card:hover .more .icon{transform:translateX(4px)}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.about-media{position:relative}
+.about-media img{border-radius:var(--r);aspect-ratio:9/10;object-fit:cover;width:100%}
+.about-badge{position:absolute;right:-24px;bottom:-24px;background:var(--p);color:var(--on-p);padding:24px 28px;border-radius:var(--r);box-shadow:0 30px 60px -25px rgba(0,0,0,.35);max-width:210px;line-height:1.3}
+.about-badge b{display:block;font-family:var(--fh);font-size:2.6rem;line-height:1}
+.about-text p{color:var(--muted);font-size:1.07rem}
+.checks{display:grid;gap:14px;margin:28px 0 34px}
+.checks li{display:flex;gap:12px;align-items:center;font-weight:500}
+.ck{width:28px;height:28px;border-radius:50%;background:var(--surface2);color:var(--pt);display:grid;place-items:center;flex-shrink:0}
+.ck .icon{width:15px;height:15px;stroke-width:3}
+
+/* ---------- Stats ---------- */
+.stats{padding:72px 0;background:var(--surface);border-block:1px solid var(--border)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stat b{font-family:var(--fh);font-size:clamp(2.4rem,4.2vw,3.5rem);color:var(--pt);display:block;line-height:1.1}
+.stat .lbl{color:var(--muted);font-size:.98rem}
+
+/* ---------- Tabs (menu / schedule / filters) ---------- */
+.tabs{display:flex;gap:10px;justify-content:center;margin-bottom:44px;flex-wrap:wrap}
+.tab{padding:.68rem 1.4rem;border-radius:999px;border:1px solid var(--border);background:transparent;color:var(--text);cursor:pointer;font:inherit;font-weight:600;font-size:.95rem;transition:all .2s}
+.tab:hover{border-color:var(--p)}
+.tab.active{background:var(--p);color:var(--on-p);border-color:var(--p)}
+.js .pane{display:none}
+.pane{margin-bottom:24px}
+.pane.active{display:block;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 64px;max-width:1000px;margin-inline:auto}
+.menu-item{padding:20px 0;border-bottom:1px dashed var(--border)}
+.menu-item h4{font-size:1.18rem;display:flex;gap:12px;align-items:baseline}
+.menu-item .dots{flex:1;border-bottom:2px dotted var(--border);transform:translateY(-5px)}
+.menu-item .price{color:var(--pt);font-family:var(--fh)}
+.menu-item p{color:var(--muted);font-size:.95rem;margin-top:4px}
+
+/* ---------- Pricing ---------- */
+.billing{display:flex;align-items:center;justify-content:center;gap:14px;margin:-24px 0 44px;font-weight:600}
+.billing small{background:var(--surface2);color:var(--pt);padding:3px 10px;border-radius:999px;font-size:.78rem}
+.switch{position:relative;width:52px;height:28px;display:inline-block}
+.switch input{opacity:0;width:0;height:0}
+.switch span{position:absolute;inset:0;background:var(--border);border-radius:999px;cursor:pointer;transition:.25s}
+.switch span::before{content:"";position:absolute;width:22px;height:22px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.25s;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.switch input:checked+span{background:var(--p)}
+.switch input:checked+span::before{transform:translateX(24px)}
+.pricing-grid{align-items:stretch}
+.plan{display:flex;flex-direction:column;position:relative}
+.plan .pname{font-family:var(--fh);font-size:1.3rem}
+.plan .price-big{font-family:var(--fh);font-size:3rem;font-weight:700;margin:18px 0 4px;line-height:1}
+.plan .price-big small{font-size:1rem;font-weight:500;color:var(--muted);font-family:var(--fb)}
+.plan ul{display:grid;gap:12px;margin:26px 0 32px;flex:1}
+.plan li{display:flex;gap:10px;align-items:flex-start;color:var(--muted)}
+.plan li .icon{color:var(--pt);width:18px;height:18px;margin-top:4px;stroke-width:3}
+.plan.featured{background:var(--p);color:var(--on-p);border-color:var(--p);transform:scale(1.04);box-shadow:0 40px 80px -40px var(--p)}
+.plan.featured:hover{transform:scale(1.04) translateY(-6px)}
+.plan.featured li,.plan.featured .price-big small{color:inherit;opacity:.88}
+.plan.featured li .icon{color:inherit}
+.plan.featured .btn{background:var(--on-p);color:var(--p);border-color:var(--on-p)}
+.badge{position:absolute;top:18px;right:18px;background:var(--a);color:var(--on-a);font-size:.74rem;font-weight:700;padding:5px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.06em}
+
+/* ---------- Gallery ---------- */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.g-item{position:relative;overflow:hidden;border-radius:var(--r);cursor:zoom-in;aspect-ratio:4/3;background:var(--surface2)}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.g-item:hover img{transform:scale(1.07)}
+.g-item .cap{position:absolute;inset:auto 0 0;padding:40px 20px 18px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;transform:translateY(20px);opacity:0;transition:.35s}
+.g-item:hover .cap{transform:none;opacity:1}
+.g-item .cap small{display:block;opacity:.75;font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}
+.g-item .cap b{font-family:var(--fh);font-size:1.15rem}
+.g-item.hide{display:none}
+
+/* ---------- Product / listing cards ---------- */
+.item-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.item-card .thumb{position:relative;aspect-ratio:16/11;overflow:hidden}
+.item-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.item-card:hover .thumb img{transform:scale(1.06)}
+.item-card .chip{position:absolute;left:16px;top:16px;background:var(--surface);color:var(--text);padding:6px 12px;border-radius:999px;font-size:.8rem;font-weight:700}
+.item-card .body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.item-card .meta{display:flex;gap:6px;align-items:center;color:var(--muted);font-size:.86rem;margin-bottom:8px}
+.item-card .meta .icon{width:15px;height:15px;color:var(--pt)}
+.item-card h3{font-size:1.25rem;margin-bottom:8px}
+.item-card p{flex:1}
+.item-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:18px;border-top:1px solid var(--border)}
+.item-card .foot b{font-family:var(--fh);font-size:1.3rem;color:var(--pt)}
+
+/* ---------- Schedule ---------- */
+.sched{max-width:900px;margin-inline:auto;display:grid;gap:12px}
+.slot{display:grid;grid-template-columns:110px 1fr auto auto;gap:20px;align-items:center;padding:18px 24px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);transition:border-color .2s,transform .2s}
+.slot:hover{border-color:var(--p);transform:translateX(4px)}
+.slot time{font-family:var(--fh);font-size:1.3rem;font-weight:700;color:var(--pt)}
+.slot h4{font-size:1.1rem}
+.slot span{color:var(--muted);font-size:.92rem}
+
+/* ---------- Team ---------- */
+.member{text-align:center;padding:0;overflow:hidden}
+.member img{aspect-ratio:5/6;object-fit:cover;width:100%}
+.member .body{padding:22px}
+.member h3{font-size:1.15rem}
+.member span{color:var(--muted);font-size:.92rem}
+.member .socials{justify-content:center;margin-top:14px}
+
+/* ---------- Process ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:step;position:relative}
+.step{position:relative;padding-top:8px}
+.step .n{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--p);color:var(--on-p);font-family:var(--fh);font-weight:700;font-size:1.4rem;margin-bottom:24px;position:relative;z-index:1;box-shadow:0 0 0 8px var(--bg)}
+.step::before{content:"";position:absolute;top:40px;left:64px;right:-28px;height:2px;background:repeating-linear-gradient(90deg,var(--border) 0 8px,transparent 8px 14px)}
+.step:last-child::before{display:none}
+.step h3{font-size:1.25rem;margin-bottom:8px}
+.step p{color:var(--muted)}
+
+/* ---------- Testimonials ---------- */
+.quote-card{display:flex;flex-direction:column;gap:18px}
+.quote-card blockquote{font-size:1.06rem;flex:1}
+.quote-card .who{display:flex;align-items:center;gap:12px;padding-top:18px;border-top:1px solid var(--border)}
+.quote-card .av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:linear-gradient(135deg,var(--p),var(--a));color:var(--on-p)}
+.quote-card .who b{display:block;font-size:.98rem}
+.quote-card .who small{color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:start}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:24px 0;background:none;border:0;color:inherit;font:inherit;font-weight:600;font-size:1.1rem;text-align:left;cursor:pointer}
+.faq-q .plus{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--surface2);color:var(--pt);transition:transform .3s;flex-shrink:0}
+.faq-q .plus .icon{width:18px;height:18px}
+.faq-item.open .plus{transform:rotate(45deg)}
+.js .faq-a{max-height:0}
+.faq-a{overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding-bottom:24px;color:var(--muted)}
+
+/* ---------- CTA band ---------- */
+.cta-band{padding:0 0 110px}
+.cta-box{background:linear-gradient(135deg,var(--cta-from),var(--cta-to));color:var(--on-cta);border-radius:var(--r);padding:72px;display:flex;justify-content:space-between;align-items:center;gap:40px;position:relative;overflow:hidden}
+.cta-box::before,.cta-box::after{content:"";position:absolute;border-radius:50%;background:currentColor;opacity:.07}
+.cta-box::before{width:360px;height:360px;right:-90px;top:-150px}
+.cta-box::after{width:220px;height:220px;right:180px;bottom:-140px}
+.cta-box h2{font-size:clamp(1.9rem,3.6vw,2.8rem);max-width:620px;position:relative}
+.cta-box p{opacity:.85;margin-top:12px;position:relative}
+.cta-box .btn{background:var(--on-cta);color:var(--cta-from);border-color:var(--on-cta);position:relative;z-index:1}
+
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:start}
+.info-list{display:grid;gap:20px;margin:32px 0}
+.info{display:flex;gap:16px;align-items:center}
+.info .ii{width:50px;height:50px;border-radius:calc(var(--r) * .6 + 4px);display:grid;place-items:center;background:var(--surface2);color:var(--pt);flex-shrink:0}
+.info small{display:block;color:var(--muted);font-size:.82rem}
+.info b{font-weight:600}
+.map{border-radius:var(--r);overflow:hidden;border:1px solid var(--border);height:230px;background:var(--surface2)}
+.map iframe{width:100%;height:100%;border:0}
+.form{padding:40px}
+.form h3{font-size:1.5rem;margin-bottom:6px}
+.form > p{color:var(--muted);margin-bottom:26px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:7px;margin-bottom:16px}
+.field label{font-size:.86rem;font-weight:600}
+.field input,.field select,.field textarea{font:inherit;font-size:16px;padding:.9rem 1rem;border-radius:calc(var(--r) * .5 + 4px);border:1px solid var(--border);background:var(--bg);color:var(--text);outline:none;transition:border-color .2s,box-shadow .2s;width:100%}
+.field textarea{min-height:130px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--p);box-shadow:0 0 0 4px rgba(var(--p-rgb),0.2)}
+.field .err{display:none;color:#e5484d;font-size:.8rem}
+.field.error input,.field.error textarea,.field.error select{border-color:#e5484d}
+.field.error .err{display:block}
+
+/* ---------- Footer ---------- */
+footer{background:var(--surface);border-top:1px solid var(--border);padding:84px 0 30px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.4fr;gap:44px}
+footer h4{font-size:1rem;margin-bottom:18px;font-family:var(--fb);font-weight:700}
+footer ul{display:grid;gap:10px;color:var(--muted)}
+footer ul a:hover{color:var(--pt)}
+.foot-about{color:var(--muted);margin:18px 0 0;max-width:320px}
+.socials{display:flex;gap:10px;margin-top:22px}
+.socials a{width:40px;height:40px;border-radius:50%;border:1px solid var(--border);display:grid;place-items:center;transition:.2s}
+.socials a:hover{background:var(--p);color:var(--on-p);border-color:var(--p)}
+.socials .icon{width:18px;height:18px}
+.newsletter{display:flex;gap:8px;margin-top:6px}
+.newsletter .field{margin:0;flex:1}
+.newsletter input{padding:.75rem .95rem;font-size:16px}
+.foot-bottom{border-top:1px solid var(--border);margin-top:60px;padding-top:24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:.9rem}
+
+/* ---------- UI helpers ---------- */
+.js .reveal{opacity:0;transform:translateY(32px);transition:opacity .85s ease,transform .85s ease}
+.js .reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,220%);visibility:hidden;background:var(--text);color:var(--bg);padding:14px 22px;border-radius:14px;display:flex;gap:10px;align-items:center;z-index:100;transition:transform .45s cubic-bezier(.2,.9,.3,1.2);box-shadow:0 20px 50px -15px rgba(0,0,0,.4);font-weight:500;max-width:92%}
+.toast.show{transform:translate(-50%,0);visibility:visible}
+.toast .icon{color:var(--a)}
+.to-top{position:fixed;right:24px;bottom:24px;width:50px;height:50px;border-radius:50%;background:var(--p);color:var(--on-p);border:0;cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s;z-index:40;box-shadow:0 14px 30px -10px var(--p)}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.lightbox{position:fixed;inset:0;background:rgba(5,6,10,.88);display:none;place-items:center;z-index:120;padding:4%}
+.lightbox.open{display:grid;animation:fade .3s}
+.lightbox figure{max-width:1000px;width:100%}
+.lightbox img{width:100%;max-height:78vh;object-fit:contain;border-radius:12px}
+.lightbox figcaption{color:#fff;text-align:center;margin-top:14px;font-family:var(--fh);font-size:1.2rem}
+.lb-close{position:absolute;top:20px;right:24px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;cursor:pointer;display:grid;place-items:center}
+.lb-close .icon{width:24px;height:24px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .grid-4,.steps{grid-template-columns:repeat(2,1fr)}
+  .step::before{display:none}
+}
+@media (max-width:960px){
+  section{padding:90px 0}
+  .nav-toggle{display:grid;place-items:center}
+  .nav-links{position:fixed;top:74px;left:4%;right:4%;flex-direction:column;align-items:stretch;gap:0;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:16px;padding:10px;box-shadow:0 30px 60px -20px rgba(0,0,0,.35);opacity:0;pointer-events:none;transform:translateY(-10px);transition:.25s}
+  .nav-links.open{opacity:1;pointer-events:auto;transform:none}
+  .nav-links a{padding:13px 14px}
+  .nav-links .btn{margin-top:6px}
+  .hero-grid,.about-grid,.contact-grid,.faq-grid,.ed-grid{grid-template-columns:1fr !important;gap:48px}
+  .grid-3,.gallery{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr);row-gap:36px}
+  .menu-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-box{flex-direction:column;align-items:flex-start;padding:56px 40px}
+  .fc-1{left:12px}.fc-2{right:12px}
+  .about-badge{right:16px;bottom:-20px}
+  .plan.featured{transform:none}
+  .plan.featured:hover{transform:translateY(-6px)}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  section{padding:76px 0}
+  .hero{padding:130px 0 80px}
+  .grid-3,.grid-4,.gallery,.steps{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .form{padding:28px 22px}
+  .cta-box{padding:44px 26px}
+  .slot{grid-template-columns:80px 1fr;row-gap:6px}
+  .slot .btn{grid-column:1 / -1}
+  .slot span{grid-column:2}
+  .float-card{display:none}
+  .trust{flex-wrap:wrap}
+  .hero-wide img{aspect-ratio:4/3}
+  .hero-ed h1{margin-top:30px}
+}
+@media (hover:none){
+  .g-item .cap{transform:none;opacity:1}
+  .card:hover,.plan.featured:hover,.slot:hover{transform:none}
+  .btn:hover{transform:none}
+}
+@media (max-width:640px){
+  .marquee-track{animation-duration:60s}
+  .nav.scrolled{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+  .js .reveal{opacity:1;transform:none}
+}
+
+/* ===== Layout: SPLIT — soft, rounded, friendly ===== */
+.hero-split{background:radial-gradient(900px 500px at 85% 10%,rgba(var(--a-rgb),0.22),transparent 70%),radial-gradient(700px 500px at 0% 100%,rgba(var(--p-rgb),0.12),transparent 70%)}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.hero-split .eyebrow{background:var(--surface2);padding:8px 14px;border-radius:999px;letter-spacing:.08em}
+.hero-split .eyebrow::before{width:8px;height:8px;border-radius:50%;background:var(--p)}
+.hero-split .hero-media img{aspect-ratio:6/5.4;border-radius:calc(var(--r) * 2)}
+.hero-split .hero-media::before{content:"";position:absolute;inset:24px -24px -24px 24px;border-radius:calc(var(--r) * 2);background:var(--surface2);z-index:-1}
+.layout-split .card .ic{border-radius:50%}
+.layout-split .stats{background:var(--p);color:var(--on-p);border:0}
+.layout-split .stat b{color:var(--on-p)}
+.layout-split .stat .lbl{color:var(--on-p);opacity:.82}
+</style>
+  <script>document.documentElement.className += " js";</script>
+</head>
+<body class="layout-split">
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="brand"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>Haven Realty</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a><a href="#about">About</a><a href="#listings">Listings</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn-sm">Browse listings</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg></button>
+    </div>
+  </header>
+
+  <main>
+  <!-- ===================== HERO ===================== -->
+  <section class="hero hero-split" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Buy · Sell · Rent</span>
+        <h1>Find the place you'll <em class="hl">love coming home to</em>.</h1>
+        <p class="lead">Local agents, honest advice and hundreds of homes for sale and rent. Let&#x27;s find your next chapter together.</p>
+        <div class="hero-actions"><a href="#contact" class="btn">Browse listings <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a href="#services" class="btn btn-ghost">Free valuation</a></div>
+        <div class="trust"><div class="avatars"><span>DO</span><span>MF</span><span>AS</span></div><div><div class="stars"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>Trusted by thousands of happy clients</div></div>
+      </div>
+      <div class="hero-media"><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 1080%22 width=%221200%22 height=%221080%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%221%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%2314532d%22/%3E%3Cstop offset=%221%22 stop-color=%22%23d4a373%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22r%22 cx=%22.3%22 cy=%22.25%22 r=%22.8%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff%22 stop-opacity=%22.35%22/%3E%3Cstop offset=%221%22 stop-color=%22%23fff%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3Cpattern id=%22d%22 width=%2226%22 height=%2226%22 patternUnits=%22userSpaceOnUse%22%3E%3Ccircle cx=%222%22 cy=%222%22 r=%221.6%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3C/pattern%3E%3C/defs%3E%3Crect width=%221200%22 height=%221080%22 fill=%22url(%23g)%22/%3E%3Crect width=%221200%22 height=%221080%22 fill=%22url(%23r)%22/%3E%3Ccircle cx=%22221%22 cy=%22816%22 r=%22331%22 fill=%22%23fff%22 fill-opacity=%220.08%22/%3E%3Ccircle cx=%22473%22 cy=%22675%22 r=%22368%22 fill=%22%23fff%22 fill-opacity=%220.07%22/%3E%3Ccircle cx=%22564%22 cy=%22921%22 r=%22393%22 fill=%22%23fff%22 fill-opacity=%220.09%22/%3E%3Crect x=%22660%22 y=%220%22 width=%22540%22 height=%22540%22 fill=%22url(%23d)%22/%3E%3Cpath d=%22M0 856 C 300 727, 660 986, 1200 813 L 1200 1080 L 0 1080 Z%22 fill=%22%23fff%22 fill-opacity=%22.10%22/%3E%3Cpath d=%22M0 943 C 360 1029, 720 835, 1200 964 L 1200 1080 L 0 1080 Z%22 fill=%22%23000%22 fill-opacity=%22.08%22/%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22228%22 y=%22266%22 width=%22372%22 height=%22140%22 rx=%2235%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22298%22 cy=%22336%22 r=%2234%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22368%22 y=%22310%22 width=%22186%22 height=%2217%22 rx=%228%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22368%22 y=%22344%22 width=%22119%22 height=%2214%22 rx=%227%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22496%22 y=%22580%22 width=%22318%22 height=%22150%22 rx=%2238%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22572%22 cy=%22655%22 r=%2236%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22647%22 y=%22628%22 width=%22159%22 height=%2218%22 rx=%229%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22647%22 y=%22664%22 width=%22102%22 height=%2215%22 rx=%228%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Crect x=%22457%22 y=%22410%22 width=%22324%22 height=%22324%22 rx=%2284%22 fill=%22%23000%22 fill-opacity=%22.14%22/%3E%3Crect x=%22438%22 y=%22378%22 width=%22324%22 height=%22324%22 rx=%2284%22 fill=%22%23fff%22 fill-opacity=%22.95%22/%3E%3Cg transform=%22translate(519.0 459.0) scale(6.750)%22 fill=%22none%22 stroke=%22%23104224%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z%22/%3E%3Cpolyline points=%229 22 9 12 15 12 15 22%22/%3E%3C/g%3E%3C/svg%3E" alt="Haven Realty" width="1200" height="1000"><div class="float-card fc-1"><div class="fi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div><b>1,800+</b><small>Homes sold</small></div></div><div class="float-card fc-2"><div class="fi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><div><b>4.9/5</b><small>Client rating</small></div></div></div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section id="services">
+    <div class="container">
+      <div class="sec-head reveal"><span class="eyebrow">Services</span><h2>How we can <em class="hl">help you</em></h2><p>Explore what Haven Realty offers — each one delivered with the same care and attention to detail our clients love.</p></div>
+      <div class="grid-3 services"><div class="card reveal d0"><span class="num">01</span><div class="ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><h3>Buy a home</h3><p>Personalized search and expert negotiation.</p><a href="#contact" class="more" data-book="Buy a home">Learn more <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div><div class="card reveal d1"><span class="num">02</span><div class="ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1"/></svg></div><h3>Sell your property</h3><p>Pro photos, staging and maximum exposure.</p><a href="#contact" class="more" data-book="Sell your property">Learn more <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div><div class="card reveal d2"><span class="num">03</span><div class="ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></div><h3>Rentals</h3><p>Quality apartments and houses for rent.</p><a href="#contact" class="more" data-book="Rentals">Learn more <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div><div class="card reveal d0"><span class="num">04</span><div class="ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div><h3>Free valuation</h3><p>Know what your home is worth in 48 hours.</p><a href="#contact" class="more" data-book="Free valuation">Learn more <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div><div class="card reveal d1"><span class="num">05</span><div class="ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div><h3>Investment</h3><p>Find income properties with strong returns.</p><a href="#contact" class="more" data-book="Investment">Learn more <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div><div class="card reveal d2"><span class="num">06</span><div class="ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Mortgage help</h3><p>Connect with trusted lenders and get pre-approved.</p><a href="#contact" class="more" data-book="Mortgage help">Learn more <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" style="background:var(--surface)">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 900 1000%22 width=%22900%22 height=%221000%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23d4a373%22/%3E%3Cstop offset=%221%22 stop-color=%22%2314532d%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22r%22 cx=%22.3%22 cy=%22.25%22 r=%22.8%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff%22 stop-opacity=%22.35%22/%3E%3Cstop offset=%221%22 stop-color=%22%23fff%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3Cpattern id=%22d%22 width=%2226%22 height=%2226%22 patternUnits=%22userSpaceOnUse%22%3E%3Ccircle cx=%222%22 cy=%222%22 r=%221.6%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3C/pattern%3E%3C/defs%3E%3Crect width=%22900%22 height=%221000%22 fill=%22url(%23g)%22/%3E%3Crect width=%22900%22 height=%221000%22 fill=%22url(%23r)%22/%3E%3Ccircle cx=%22488%22 cy=%22833%22 r=%22244%22 fill=%22%23fff%22 fill-opacity=%220.06%22/%3E%3Ccircle cx=%22181%22 cy=%22869%22 r=%22333%22 fill=%22%23fff%22 fill-opacity=%220.12%22/%3E%3Ccircle cx=%22115%22 cy=%22360%22 r=%22369%22 fill=%22%23fff%22 fill-opacity=%220.07%22/%3E%3Crect x=%22495%22 y=%220%22 width=%22405%22 height=%22500%22 fill=%22url(%23d)%22/%3E%3Cpath d=%22M0 737 C 225 617, 495 857, 900 697 L 900 1000 L 0 1000 Z%22 fill=%22%23fff%22 fill-opacity=%22.10%22/%3E%3Cpath d=%22M0 817 C 270 897, 540 717, 900 837 L 900 1000 L 0 1000 Z%22 fill=%22%23000%22 fill-opacity=%22.08%22/%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22411%22 y=%22365%22 width=%22331%22 height=%22127%22 rx=%2232%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22475%22 cy=%22428%22 r=%2230%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22538%22 y=%22405%22 width=%22165%22 height=%2215%22 rx=%228%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22538%22 y=%22436%22 width=%22106%22 height=%2213%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22536%22 y=%22311%22 width=%22334%22 height=%22123%22 rx=%2231%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22598%22 cy=%22373%22 r=%2230%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22659%22 y=%22350%22 width=%22167%22 height=%2215%22 rx=%227%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22659%22 y=%22380%22 width=%22107%22 height=%2212%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Crect x=%22331%22 y=%22392%22 width=%22270%22 height=%22270%22 rx=%2270%22 fill=%22%23000%22 fill-opacity=%22.14%22/%3E%3Crect x=%22315%22 y=%22365%22 width=%22270%22 height=%22270%22 rx=%2270%22 fill=%22%23fff%22 fill-opacity=%22.95%22/%3E%3Cg transform=%22translate(382.5 432.5) scale(5.625)%22 fill=%22none%22 stroke=%22%23aa825c%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z%22/%3E%3Ccircle cx=%227.5%22 cy=%227.5%22 r=%221%22/%3E%3C/g%3E%3C/svg%3E" alt="About Haven Realty" loading="lazy" width="900" height="1000">
+        <div class="about-badge"><b>21</b>Avg. days on market</div>
+      </div>
+      <div class="about-text reveal d1">
+        <span class="eyebrow">About us</span>
+        <h2 style="font-size:clamp(2rem,4vw,3rem);margin:.7rem 0 1.2rem">Local experts who know every street</h2>
+        <p>Haven Realty is a family-run agency with 20 years in the neighborhood. Our agents live here, know the schools, the shortcuts and the best coffee spots.</p>
+        <ul class="checks"><li><span class="ck"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Homes sold 12% above average</li><li><span class="ck"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Average 21 days on market</li><li><span class="ck"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>No upfront fees for sellers</li></ul>
+        <a href="#contact" class="btn">Browse listings <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LISTINGS ===================== -->
+  <section id="listings">
+    <div class="container">
+      <div class="sec-head center reveal"><span class="eyebrow">Listings</span><h2>Featured <em class="hl">properties</em></h2><p>Hand-picked homes available right now.</p></div>
+      <div class="grid-3"><article class="card item-card reveal d0"><div class="thumb"><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1100 756%22 width=%221100%22 height=%22756%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%221%22 x2=%221%22 y2=%220%22%3E%3Cstop offset=%220%22 stop-color=%22%2314532d%22/%3E%3Cstop offset=%221%22 stop-color=%22%23d4a373%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22r%22 cx=%22.3%22 cy=%22.25%22 r=%22.8%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff%22 stop-opacity=%22.35%22/%3E%3Cstop offset=%221%22 stop-color=%22%23fff%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3Cpattern id=%22d%22 width=%2226%22 height=%2226%22 patternUnits=%22userSpaceOnUse%22%3E%3Ccircle cx=%222%22 cy=%222%22 r=%221.6%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3C/pattern%3E%3C/defs%3E%3Crect width=%221100%22 height=%22756%22 fill=%22url(%23g)%22/%3E%3Crect width=%221100%22 height=%22756%22 fill=%22url(%23r)%22/%3E%3Ccircle cx=%221090%22 cy=%22201%22 r=%22210%22 fill=%22%23fff%22 fill-opacity=%220.06%22/%3E%3Ccircle cx=%22959%22 cy=%22544%22 r=%22138%22 fill=%22%23fff%22 fill-opacity=%220.09%22/%3E%3Ccircle cx=%22398%22 cy=%22613%22 r=%22276%22 fill=%22%23fff%22 fill-opacity=%220.06%22/%3E%3Crect x=%22605%22 y=%220%22 width=%22495%22 height=%22378%22 fill=%22url(%23d)%22/%3E%3Cpath d=%22M0 599 C 275 508, 605 690, 1100 569 L 1100 756 L 0 756 Z%22 fill=%22%23fff%22 fill-opacity=%22.10%22/%3E%3Cpath d=%22M0 660 C 330 720, 660 584, 1100 675 L 1100 756 L 0 756 Z%22 fill=%22%23000%22 fill-opacity=%22.08%22/%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22548%22 y=%2271%22 width=%22214%22 height=%22117%22 rx=%2229%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22607%22 cy=%22130%22 r=%2228%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22665%22 y=%22109%22 width=%22107%22 height=%2214%22 rx=%227%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22665%22 y=%22137%22 width=%2269%22 height=%2212%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22428%22 y=%2272%22 width=%22214%22 height=%22102%22 rx=%2226%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22479%22 cy=%22123%22 r=%2224%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22530%22 y=%22105%22 width=%22107%22 height=%2212%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22530%22 y=%22129%22 width=%2269%22 height=%2210%22 rx=%225%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Crect x=%22450%22 y=%22287%22 width=%22227%22 height=%22227%22 rx=%2259%22 fill=%22%23000%22 fill-opacity=%22.14%22/%3E%3Crect x=%22437%22 y=%22265%22 width=%22227%22 height=%22227%22 rx=%2259%22 fill=%22%23fff%22 fill-opacity=%22.95%22/%3E%3Cg transform=%22translate(493.3 321.3) scale(4.725)%22 fill=%22none%22 stroke=%22%23104224%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z%22/%3E%3Cpolyline points=%229 22 9 12 15 12 15 22%22/%3E%3C/g%3E%3C/svg%3E" alt="Modern Family Home" loading="lazy"><span class="chip">Oak Hills</span></div><div class="body"><div class="meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1"/></svg><span>Oak Hills · 4 bd · 3 ba · 2,600 sqft</span></div><h3>Modern Family Home</h3><p>Open-plan living, chef&#x27;s kitchen and a large backyard.</p><div class="foot"><b>$685,000</b><a href="#contact" class="btn btn-sm" data-book="Modern Family Home">Details <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div></article><article class="card item-card reveal d1"><div class="thumb"><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1100 756%22 width=%221100%22 height=%22756%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23d4a373%22/%3E%3Cstop offset=%221%22 stop-color=%22%2314532d%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22r%22 cx=%22.3%22 cy=%22.25%22 r=%22.8%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff%22 stop-opacity=%22.35%22/%3E%3Cstop offset=%221%22 stop-color=%22%23fff%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3Cpattern id=%22d%22 width=%2226%22 height=%2226%22 patternUnits=%22userSpaceOnUse%22%3E%3Ccircle cx=%222%22 cy=%222%22 r=%221.6%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3C/pattern%3E%3C/defs%3E%3Crect width=%221100%22 height=%22756%22 fill=%22url(%23g)%22/%3E%3Crect width=%221100%22 height=%22756%22 fill=%22url(%23r)%22/%3E%3Ccircle cx=%221012%22 cy=%22729%22 r=%22211%22 fill=%22%23fff%22 fill-opacity=%220.06%22/%3E%3Ccircle cx=%22526%22 cy=%22190%22 r=%22289%22 fill=%22%23fff%22 fill-opacity=%220.07%22/%3E%3Ccircle cx=%221084%22 cy=%22340%22 r=%22217%22 fill=%22%23fff%22 fill-opacity=%220.06%22/%3E%3Crect x=%22605%22 y=%220%22 width=%22495%22 height=%22378%22 fill=%22url(%23d)%22/%3E%3Cpath d=%22M0 593 C 275 502, 605 683, 1100 562 L 1100 756 L 0 756 Z%22 fill=%22%23fff%22 fill-opacity=%22.10%22/%3E%3Cpath d=%22M0 653 C 330 713, 660 577, 1100 668 L 1100 756 L 0 756 Z%22 fill=%22%23000%22 fill-opacity=%22.08%22/%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22519%22 y=%22205%22 width=%22261%22 height=%22110%22 rx=%2228%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22574%22 cy=%22260%22 r=%2226%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22629%22 y=%22241%22 width=%22131%22 height=%2213%22 rx=%227%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22629%22 y=%22267%22 width=%2284%22 height=%2211%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22354%22 y=%22269%22 width=%22253%22 height=%2291%22 rx=%2223%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22400%22 cy=%22314%22 r=%2222%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22445%22 y=%22298%22 width=%22126%22 height=%2211%22 rx=%225%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22445%22 y=%22320%22 width=%2281%22 height=%229%22 rx=%225%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Crect x=%22450%22 y=%22287%22 width=%22227%22 height=%22227%22 rx=%2259%22 fill=%22%23000%22 fill-opacity=%22.14%22/%3E%3Crect x=%22437%22 y=%22265%22 width=%22227%22 height=%22227%22 rx=%2259%22 fill=%22%23fff%22 fill-opacity=%22.95%22/%3E%3Cg transform=%22translate(493.3 321.3) scale(4.725)%22 fill=%22none%22 stroke=%22%23aa825c%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z%22/%3E%3Ccircle cx=%227.5%22 cy=%227.5%22 r=%221%22/%3E%3C/g%3E%3C/svg%3E" alt="Downtown Loft" loading="lazy"><span class="chip">City Center</span></div><div class="body"><div class="meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1"/></svg><span>City Center · 2 bd · 2 ba · 1,200 sqft</span></div><h3>Downtown Loft</h3><p>Exposed brick, high ceilings and skyline views.</p><div class="foot"><b>$420,000</b><a href="#contact" class="btn btn-sm" data-book="Downtown Loft">Details <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div></article><article class="card item-card reveal d2"><div class="thumb"><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1100 756%22 width=%221100%22 height=%22756%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%221%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%2314532d%22/%3E%3Cstop offset=%221%22 stop-color=%22%23d4a373%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22r%22 cx=%22.3%22 cy=%22.25%22 r=%22.8%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff%22 stop-opacity=%22.35%22/%3E%3Cstop offset=%221%22 stop-color=%22%23fff%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3Cpattern id=%22d%22 width=%2226%22 height=%2226%22 patternUnits=%22userSpaceOnUse%22%3E%3Ccircle cx=%222%22 cy=%222%22 r=%221.6%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3C/pattern%3E%3C/defs%3E%3Crect width=%221100%22 height=%22756%22 fill=%22url(%23g)%22/%3E%3Crect width=%221100%22 height=%22756%22 fill=%22url(%23r)%22/%3E%3Ccircle cx=%22524%22 cy=%2284%22 r=%22150%22 fill=%22%23fff%22 fill-opacity=%220.10%22/%3E%3Ccircle cx=%221098%22 cy=%22529%22 r=%22170%22 fill=%22%23fff%22 fill-opacity=%220.05%22/%3E%3Ccircle cx=%22729%22 cy=%22738%22 r=%22262%22 fill=%22%23fff%22 fill-opacity=%220.12%22/%3E%3Crect x=%22605%22 y=%220%22 width=%22495%22 height=%22378%22 fill=%22url(%23d)%22/%3E%3Cpath d=%22M0 557 C 275 466, 605 648, 1100 527 L 1100 756 L 0 756 Z%22 fill=%22%23fff%22 fill-opacity=%22.10%22/%3E%3Cpath d=%22M0 617 C 330 678, 660 542, 1100 633 L 1100 756 L 0 756 Z%22 fill=%22%23000%22 fill-opacity=%22.08%22/%3E%3Cg opacity=%22.9%22%3E%3Crect x=%2272%22 y=%22276%22 width=%22250%22 height=%22120%22 rx=%2230%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22132%22 cy=%22336%22 r=%2229%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22192%22 y=%22314%22 width=%22125%22 height=%2214%22 rx=%227%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22192%22 y=%22343%22 width=%2280%22 height=%2212%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22121%22 y=%22410%22 width=%22253%22 height=%2297%22 rx=%2224%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22170%22 cy=%22458%22 r=%2223%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22218%22 y=%22441%22 width=%22126%22 height=%2212%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22218%22 y=%22464%22 width=%2281%22 height=%2210%22 rx=%225%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Crect x=%22450%22 y=%22287%22 width=%22227%22 height=%22227%22 rx=%2259%22 fill=%22%23000%22 fill-opacity=%22.14%22/%3E%3Crect x=%22437%22 y=%22265%22 width=%22227%22 height=%22227%22 rx=%2259%22 fill=%22%23fff%22 fill-opacity=%22.95%22/%3E%3Cg transform=%22translate(493.3 321.3) scale(4.725)%22 fill=%22none%22 stroke=%22%23104224%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%227.5%22 cy=%2215.5%22 r=%225.5%22/%3E%3Cpath d=%22m21 2-9.6 9.6%22/%3E%3Cpath d=%22m15.5 7.5 3 3L22 7l-3-3%22/%3E%3C/g%3E%3C/svg%3E" alt="Lakeside Cottage" loading="lazy"><span class="chip">Willow Lake</span></div><div class="body"><div class="meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1"/></svg><span>Willow Lake · 3 bd · 2 ba · 1,750 sqft</span></div><h3>Lakeside Cottage</h3><p>Private dock, wraparound porch and sunsets.</p><div class="foot"><b>$510,000</b><a href="#contact" class="btn btn-sm" data-book="Lakeside Cottage">Details <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div></article><article class="card item-card reveal d0"><div class="thumb"><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1100 756%22 width=%221100%22 height=%22756%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23d4a373%22/%3E%3Cstop offset=%221%22 stop-color=%22%2314532d%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22r%22 cx=%22.3%22 cy=%22.25%22 r=%22.8%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff%22 stop-opacity=%22.35%22/%3E%3Cstop offset=%221%22 stop-color=%22%23fff%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3Cpattern id=%22d%22 width=%2226%22 height=%2226%22 patternUnits=%22userSpaceOnUse%22%3E%3Ccircle cx=%222%22 cy=%222%22 r=%221.6%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3C/pattern%3E%3C/defs%3E%3Crect width=%221100%22 height=%22756%22 fill=%22url(%23g)%22/%3E%3Crect width=%221100%22 height=%22756%22 fill=%22url(%23r)%22/%3E%3Ccircle cx=%22515%22 cy=%2220%22 r=%22169%22 fill=%22%23fff%22 fill-opacity=%220.05%22/%3E%3Ccircle cx=%22771%22 cy=%22128%22 r=%22167%22 fill=%22%23fff%22 fill-opacity=%220.11%22/%3E%3Ccircle cx=%22387%22 cy=%22200%22 r=%22272%22 fill=%22%23fff%22 fill-opacity=%220.10%22/%3E%3Crect x=%22605%22 y=%220%22 width=%22495%22 height=%22378%22 fill=%22url(%23d)%22/%3E%3Cpath d=%22M0 610 C 275 519, 605 701, 1100 580 L 1100 756 L 0 756 Z%22 fill=%22%23fff%22 fill-opacity=%22.10%22/%3E%3Cpath d=%22M0 671 C 330 731, 660 595, 1100 686 L 1100 756 L 0 756 Z%22 fill=%22%23000%22 fill-opacity=%22.08%22/%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22638%22 y=%22232%22 width=%22269%22 height=%22108%22 rx=%2227%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22692%22 cy=%22286%22 r=%2226%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22746%22 y=%22266%22 width=%22134%22 height=%2213%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22746%22 y=%22292%22 width=%2286%22 height=%2211%22 rx=%225%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Cg opacity=%22.9%22%3E%3Crect x=%2259%22 y=%22369%22 width=%22254%22 height=%22102%22 rx=%2226%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22110%22 cy=%22420%22 r=%2225%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22161%22 y=%22402%22 width=%22127%22 height=%2212%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22161%22 y=%22426%22 width=%2281%22 height=%2210%22 rx=%225%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Crect x=%22450%22 y=%22287%22 width=%22227%22 height=%22227%22 rx=%2259%22 fill=%22%23000%22 fill-opacity=%22.14%22/%3E%3Crect x=%22437%22 y=%22265%22 width=%22227%22 height=%22227%22 rx=%2259%22 fill=%22%23fff%22 fill-opacity=%22.95%22/%3E%3Cg transform=%22translate(493.3 321.3) scale(4.725)%22 fill=%22none%22 stroke=%22%23aa825c%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M3 3v18h18%22/%3E%3Cpath d=%22m19 9-5 5-4-4-3 3%22/%3E%3C/g%3E%3C/svg%3E" alt="Garden Townhouse" loading="lazy"><span class="chip">Maple District</span></div><div class="body"><div class="meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1"/></svg><span>Maple District · 3 bd · 2.5 ba</span></div><h3>Garden Townhouse</h3><p>Pet friendly with private garden and garage.</p><div class="foot"><b>$2,950/mo</b><a href="#contact" class="btn btn-sm" data-book="Garden Townhouse">Details <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div></article><article class="card item-card reveal d1"><div class="thumb"><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1100 756%22 width=%221100%22 height=%22756%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%221%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%2314532d%22/%3E%3Cstop offset=%221%22 stop-color=%22%23d4a373%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22r%22 cx=%22.3%22 cy=%22.25%22 r=%22.8%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff%22 stop-opacity=%22.35%22/%3E%3Cstop offset=%221%22 stop-color=%22%23fff%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3Cpattern id=%22d%22 width=%2226%22 height=%2226%22 patternUnits=%22userSpaceOnUse%22%3E%3Ccircle cx=%222%22 cy=%222%22 r=%221.6%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3C/pattern%3E%3C/defs%3E%3Crect width=%221100%22 height=%22756%22 fill=%22url(%23g)%22/%3E%3Crect width=%221100%22 height=%22756%22 fill=%22url(%23r)%22/%3E%3Ccircle cx=%22361%22 cy=%22577%22 r=%22296%22 fill=%22%23fff%22 fill-opacity=%220.07%22/%3E%3Ccircle cx=%22640%22 cy=%22498%22 r=%22267%22 fill=%22%23fff%22 fill-opacity=%220.08%22/%3E%3Ccircle cx=%22729%22 cy=%22385%22 r=%22287%22 fill=%22%23fff%22 fill-opacity=%220.07%22/%3E%3Crect x=%22605%22 y=%220%22 width=%22495%22 height=%22378%22 fill=%22url(%23d)%22/%3E%3Cpath d=%22M0 549 C 275 458, 605 640, 1100 519 L 1100 756 L 0 756 Z%22 fill=%22%23fff%22 fill-opacity=%22.10%22/%3E%3Cpath d=%22M0 610 C 330 670, 660 534, 1100 625 L 1100 756 L 0 756 Z%22 fill=%22%23000%22 fill-opacity=%22.08%22/%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22373%22 y=%22298%22 width=%22245%22 height=%22112%22 rx=%2228%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22429%22 cy=%22354%22 r=%2227%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22485%22 y=%22334%22 width=%22123%22 height=%2213%22 rx=%227%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22485%22 y=%22361%22 width=%2278%22 height=%2211%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22585%22 y=%22370%22 width=%22240%22 height=%22104%22 rx=%2226%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22637%22 cy=%22422%22 r=%2225%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22690%22 y=%22404%22 width=%22120%22 height=%2212%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22690%22 y=%22429%22 width=%2277%22 height=%2210%22 rx=%225%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Crect x=%22450%22 y=%22287%22 width=%22227%22 height=%22227%22 rx=%2259%22 fill=%22%23000%22 fill-opacity=%22.14%22/%3E%3Crect x=%22437%22 y=%22265%22 width=%22227%22 height=%22227%22 rx=%2259%22 fill=%22%23fff%22 fill-opacity=%22.95%22/%3E%3Cg transform=%22translate(493.3 321.3) scale(4.725)%22 fill=%22none%22 stroke=%22%23104224%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect width=%2220%22 height=%2214%22 x=%222%22 y=%227%22 rx=%222%22/%3E%3Cpath d=%22M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16%22/%3E%3C/g%3E%3C/svg%3E" alt="Luxury Penthouse" loading="lazy"><span class="chip">Harbor View</span></div><div class="body"><div class="meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1"/></svg><span>Harbor View · 3 bd · 3 ba · 2,100 sqft</span></div><h3>Luxury Penthouse</h3><p>Rooftop terrace and floor-to-ceiling windows.</p><div class="foot"><b>$1,250,000</b><a href="#contact" class="btn btn-sm" data-book="Luxury Penthouse">Details <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div></article><article class="card item-card reveal d2"><div class="thumb"><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1100 756%22 width=%221100%22 height=%22756%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%221%22 x2=%221%22 y2=%220%22%3E%3Cstop offset=%220%22 stop-color=%22%23d4a373%22/%3E%3Cstop offset=%221%22 stop-color=%22%2314532d%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22r%22 cx=%22.3%22 cy=%22.25%22 r=%22.8%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff%22 stop-opacity=%22.35%22/%3E%3Cstop offset=%221%22 stop-color=%22%23fff%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3Cpattern id=%22d%22 width=%2226%22 height=%2226%22 patternUnits=%22userSpaceOnUse%22%3E%3Ccircle cx=%222%22 cy=%222%22 r=%221.6%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3C/pattern%3E%3C/defs%3E%3Crect width=%221100%22 height=%22756%22 fill=%22url(%23g)%22/%3E%3Crect width=%221100%22 height=%22756%22 fill=%22url(%23r)%22/%3E%3Ccircle cx=%22596%22 cy=%22269%22 r=%22185%22 fill=%22%23fff%22 fill-opacity=%220.05%22/%3E%3Ccircle cx=%22167%22 cy=%22361%22 r=%22317%22 fill=%22%23fff%22 fill-opacity=%220.10%22/%3E%3Ccircle cx=%2265%22 cy=%22543%22 r=%22209%22 fill=%22%23fff%22 fill-opacity=%220.09%22/%3E%3Crect x=%22605%22 y=%220%22 width=%22495%22 height=%22378%22 fill=%22url(%23d)%22/%3E%3Cpath d=%22M0 578 C 275 487, 605 668, 1100 548 L 1100 756 L 0 756 Z%22 fill=%22%23fff%22 fill-opacity=%22.10%22/%3E%3Cpath d=%22M0 638 C 330 699, 660 563, 1100 653 L 1100 756 L 0 756 Z%22 fill=%22%23000%22 fill-opacity=%22.08%22/%3E%3Cg opacity=%22.9%22%3E%3Crect x=%22500%22 y=%22400%22 width=%22229%22 height=%22104%22 rx=%2226%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22552%22 cy=%22452%22 r=%2225%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22604%22 y=%22433%22 width=%22115%22 height=%2213%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22604%22 y=%22458%22 width=%2273%22 height=%2210%22 rx=%225%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Cg opacity=%22.9%22%3E%3Crect x=%2277%22 y=%22271%22 width=%22242%22 height=%22101%22 rx=%2225%22 fill=%22%23fff%22 fill-opacity=%22.16%22/%3E%3Ccircle cx=%22128%22 cy=%22322%22 r=%2224%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22178%22 y=%22304%22 width=%22121%22 height=%2212%22 rx=%226%22 fill=%22%23fff%22 fill-opacity=%22.6%22/%3E%3Crect x=%22178%22 y=%22328%22 width=%2277%22 height=%2210%22 rx=%225%22 fill=%22%23fff%22 fill-opacity=%22.35%22/%3E%3C/g%3E%3Crect x=%22450%22 y=%22287%22 width=%22227%22 height=%22227%22 rx=%2259%22 fill=%22%23000%22 fill-opacity=%22.14%22/%3E%3Crect x=%22437%22 y=%22265%22 width=%22227%22 height=%22227%22 rx=%2259%22 fill=%22%23fff%22 fill-opacity=%22.95%22/%3E%3Cg transform=%22translate(493.3 321.3) scale(4.725)%22 fill=%22none%22 stroke=%22%23aa825c%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z%22/%3E%3C/g%3E%3C/svg%3E" alt="Starter Condo" loading="lazy"><span class="chip">Brookside</span></div><div class="body"><div class="meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1"/></svg><span>Brookside · 1 bd · 1 ba · 720 sqft</span></div><h3>Starter Condo</h3><p>Bright, renovated and close to transit.</p><div class="foot"><b>$1,650/mo</b><a href="#contact" class="btn btn-sm" data-book="Starter Condo">Details <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div></article></div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS ===================== -->
+  <section class="stats">
+    <div class="container stats-grid"><div class="stat"><b><span class="cnt" data-count="1800" data-comma="1">1,800</span>+</b><span class="lbl">Homes sold</span></div><div class="stat"><b><span class="cnt" data-count="21" data-comma="0">21</span></b><span class="lbl">Avg. days on market</span></div><div class="stat"><b><span class="cnt" data-count="20" data-comma="0">20</span></b><span class="lbl">Years of experience</span></div><div class="stat"><b><span class="cnt" data-count="4.9" data-comma="0">4.9</span></b><span class="lbl">Client rating</span></div></div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section id="reviews">
+    <div class="container">
+      <div class="sec-head center reveal"><span class="eyebrow">Reviews</span><h2>Stories from <em class="hl">our community</em></h2></div>
+      <div class="grid-3"><div class="card quote-card reveal d0"><div class="stars"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><blockquote>“Haven found us our dream home in a crazy market. They never gave up.”</blockquote><div class="who"><span class="av">DO</span><div><b>Daniel &amp; Ruth Owens</b><small>Buyers</small></div></div></div><div class="card quote-card reveal d1"><div class="stars"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><blockquote>“Sold our house in 9 days, above asking. Incredible marketing.”</blockquote><div class="who"><span class="av">MF</span><div><b>Megan Fisher</b><small>Seller</small></div></div></div><div class="card quote-card reveal d2"><div class="stars"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><blockquote>“They made renting stress-free and super transparent.”</blockquote><div class="who"><span class="av">AS</span><div><b>Ahmed Saleh</b><small>Tenant</small></div></div></div></div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section id="faq" style="background:var(--surface)">
+    <div class="container faq-grid">
+      <div class="sec-head reveal"><span class="eyebrow">FAQ</span><h2>Questions? <em class="hl">Answers.</em></h2><p>Can't find what you're looking for? Call us at <a href="tel:5552461357" style="color:var(--pt);font-weight:600">(555) 246-1357</a> or send us a message.</p></div>
+      <div class="reveal d1"><div class="faq-item"><button class="faq-q" aria-expanded="false">How much does it cost to sell with you?<span class="plus"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></span></button><div class="faq-a"><p>Our commission is competitive and only paid at closing.</p></div></div><div class="faq-item"><button class="faq-q" aria-expanded="false">Can you help me get pre-approved?<span class="plus"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></span></button><div class="faq-a"><p>Yes, we partner with trusted local lenders.</p></div></div><div class="faq-item"><button class="faq-q" aria-expanded="false">Do you handle rentals?<span class="plus"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></span></button><div class="faq-a"><p>Yes, we list and manage rental properties.</p></div></div><div class="faq-item"><button class="faq-q" aria-expanded="false">How do I get a valuation?<span class="plus"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></span></button><div class="faq-a"><p>Fill out the form and we&#x27;ll send a free report in 48 hours.</p></div></div></div>
+    </div>
+  </section>
+
+  <!-- ===================== CALL TO ACTION ===================== -->
+  <section class="cta-band" style="padding-top:110px">
+    <div class="container">
+      <div class="cta-box reveal">
+        <div><h2>Ready to experience Haven Realty?</h2><p>Get in touch today — we usually reply within 24 hours.</p></div>
+        <a href="#contact" class="btn">Browse listings <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" style="padding-top:0">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <span class="eyebrow">Contact</span>
+        <h2 style="font-size:clamp(2rem,4vw,3rem);margin:.7rem 0 1rem">Let's <em class="hl">talk</em></h2>
+        <p style="color:var(--muted)">Questions, bookings or quotes — we're here to help.</p>
+        <div class="info-list">
+          <a class="info" href="tel:5552461357"><span class="ii"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><small>Phone</small><b>(555) 246-1357</b></span></a>
+          <a class="info" href="mailto:hello@havenrealty.com"><span class="ii"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span><span><small>Email</small><b>hello@havenrealty.com</b></span></a>
+          <div class="info"><span class="ii"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><span><small>Address</small><b>100 Main Street, Raleigh, NC</b></span></div>
+          <div class="info"><span class="ii"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span><span><small>Hours</small><b>Mon–Sat · 9 am – 7 pm</b></span></div>
+        </div>
+        <div class="map"><iframe title="Map" loading="lazy" src="https://maps.google.com/maps?q=100+Main+Street,+Raleigh,+NC&amp;z=14&amp;output=embed"></iframe></div>
+      </div>
+      <!-- To receive messages by email, add action="https://formspree.io/f/YOUR_ID" to this form (see Customization Guide). -->
+      <form class="card form reveal d1" data-validate data-success="Thank you! Your message was sent — we'll reply within 24 hours." novalidate>
+        <h3>Send us a message</h3>
+        <p>Fill in the form and our team will get back to you.</p>
+        <div class="form-row">
+          <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Jane Smith" required><span class="err">Please enter your name.</span></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="jane@email.com" required><span class="err">Please enter a valid email.</span></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="(555) 000-0000"></div>
+          <div class="field"><label for="service">Interested in</label><select id="service" name="service"><option>Buy a home</option><option>Sell your property</option><option>Rentals</option><option>Free valuation</option><option>Investment</option><option>Mortgage help</option><option>Other</option></select></div>
+        </div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us a little about what you need..." required></textarea><span class="err">Please write a short message.</span></div>
+        <button type="submit" class="btn btn-block">Send message <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
+      </form>
+    </div>
+  </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <a href="#home" class="brand"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>Haven Realty</a>
+          <p class="foot-about">Local agents, honest advice and hundreds of homes for sale and rent. Let&#x27;s find your next chapter together.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+          </div>
+        </div>
+        <div><h4>Explore</h4><ul><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#listings">Listings</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div><h4>Services</h4><ul><li><a href="#services">Buy a home</a></li><li><a href="#services">Sell your property</a></li><li><a href="#services">Rentals</a></li><li><a href="#services">Free valuation</a></li><li><a href="#services">Investment</a></li></ul></div>
+        <div>
+          <h4>Newsletter</h4>
+          <ul><li>News, offers and tips. No spam.</li></ul>
+          <form class="newsletter" data-validate data-success="You're subscribed — welcome aboard!" novalidate style="margin-top:14px">
+            <div class="field"><input type="email" name="email" placeholder="Your email" aria-label="Email" required></div>
+            <button class="btn btn-sm" type="submit" aria-label="Subscribe"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
+          </form>
+          <ul style="margin-top:18px"><li>(555) 246-1357</li><li>hello@havenrealty.com</li></ul>
+        </div>
+      </div>
+      <div class="foot-bottom"><span>© <span class="year">2026</span> Haven Realty. All rights reserved.</span><span><a href="#">Privacy Policy</a> · <a href="#">Terms</a></span></div>
+    </div>
+  </footer>
+
+  <!-- UI helpers -->
+  <button class="to-top" aria-label="Back to top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></button>
+  <div class="toast" role="status" aria-live="polite"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="toast-msg"></span></div>
+  
+
+  <script>/* ==========================================================
+   Site scripts — The Ultimate 50 Website Bundle
+   No dependencies. Works offline. Safe to edit.
+   ========================================================== */
+(function () {
+  'use strict';
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+
+  /* ---- Sticky navigation + back-to-top ---- */
+  var nav = $('.nav'), toTop = $('.to-top');
+  function onScroll() {
+    var y = window.scrollY;
+    if (nav) nav.classList.toggle('scrolled', y > 30);
+    if (toTop) toTop.classList.toggle('show', y > 700);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  if (toTop) toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  /* ---- Mobile menu ---- */
+  var toggle = $('.nav-toggle'), links = $('#navLinks');
+  if (toggle && links) {
+    toggle.addEventListener('click', function () {
+      var open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    var closeMenu = function () { links.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); };
+    $$('a', links).forEach(function (a) { a.addEventListener('click', closeMenu); });
+    document.addEventListener('click', function (e) { if (!links.contains(e.target) && !toggle.contains(e.target)) closeMenu(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+    window.addEventListener('resize', function () { if (window.innerWidth > 960) closeMenu(); });
+  }
+
+  /* ---- Active link on scroll ---- */
+  var sections = $$('section[id]');
+  if ('IntersectionObserver' in window && links) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        $$('a', links).forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { spy.observe(s); });
+  }
+
+  /* ---- Reveal on scroll ---- */
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    $$('.reveal').forEach(function (el) { io.observe(el); });
+  } else { $$('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+
+  /* ---- Animated counters ---- */
+  function fmt(v, dec, comma) {
+    var s = v.toFixed(dec);
+    return comma ? s.replace(/\B(?=(\d{3})+(?!\d))/g, ',') : s;
+  }
+  if ('IntersectionObserver' in window) {
+    var co = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target, end = parseFloat(el.dataset.count), dec = (el.dataset.count.split('.')[1] || '').length;
+        var comma = el.dataset.comma === '1', t0 = performance.now(), dur = 1600;
+        (function step(t) {
+          var k = Math.min((t - t0) / dur, 1), v = end * (1 - Math.pow(1 - k, 3));
+          el.textContent = fmt(v, dec, comma);
+          if (k < 1) requestAnimationFrame(step);
+        })(t0);
+        co.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    $$('[data-count]').forEach(function (el) { co.observe(el); });
+  }
+
+  /* ---- Tabs (menus, schedules) ---- */
+  $$('[data-tabs]').forEach(function (wrap) {
+    var btns = $$('.tab', wrap), panes = $$('.pane', wrap);
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        btns.forEach(function (x) { x.classList.toggle('active', x === b); x.setAttribute('aria-selected', x === b); });
+        panes.forEach(function (p) { p.classList.toggle('active', p.dataset.pane === b.dataset.tab); });
+      });
+    });
+  });
+
+  /* ---- Gallery filter ---- */
+  $$('[data-filter-wrap]').forEach(function (wrap) {
+    var btns = $$('.tab', wrap), items = $$('.g-item', wrap);
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        btns.forEach(function (x) { x.classList.toggle('active', x === b); });
+        var f = b.dataset.filter;
+        items.forEach(function (i) { i.classList.toggle('hide', f !== 'all' && i.dataset.tag !== f); });
+      });
+    });
+  });
+
+  /* ---- Lightbox ---- */
+  var lb = $('.lightbox');
+  if (lb) {
+    var lbImg = $('img', lb), lbCap = $('figcaption', lb);
+    $$('.g-item').forEach(function (item) {
+      item.addEventListener('click', function () {
+        lbImg.src = $('img', item).src;
+        lbImg.alt = item.dataset.caption || '';
+        lbCap.textContent = item.dataset.caption || '';
+        lb.classList.add('open');
+      });
+    });
+    lb.addEventListener('click', function (e) { if (e.target === lb || e.target.closest('.lb-close')) lb.classList.remove('open'); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lb.classList.remove('open'); });
+  }
+
+  /* ---- FAQ accordion ---- */
+  $$('.faq-item').forEach(function (item) {
+    var q = $('.faq-q', item), a = $('.faq-a', item);
+    q.addEventListener('click', function () {
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open);
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : 0;
+    });
+  });
+
+  /* ---- Pricing: monthly / yearly toggle (yearly = 20% off) ---- */
+  var billing = $('#billing');
+  if (billing) {
+    billing.addEventListener('change', function () {
+      var yearly = billing.checked;
+      $$('.amt[data-m]').forEach(function (el) {
+        var m = parseFloat(el.dataset.m);
+        el.textContent = yearly ? Math.round(m * 0.8) : m;
+      });
+      $$('.per[data-y]').forEach(function (el) { el.textContent = yearly ? el.dataset.y : el.dataset.mo; });
+    });
+  }
+
+  /* ---- Toast notifications ---- */
+  var toast = $('.toast'), toastTimer;
+  function notify(msg) {
+    if (!toast) return alert(msg);
+    $('.toast-msg', toast).textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 4000);
+  }
+
+  /* ---- "Book / Choose" buttons pre-fill the contact form ---- */
+  $$('[data-book]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var msg = $('#message');
+      if (msg) msg.value = 'Hi! I\'m interested in: ' + btn.dataset.book + '. ';
+    });
+  });
+
+  /* ---- Forms: validation + demo submit ----
+     To receive real messages, add an action URL to the <form>
+     (for example Formspree: action="https://formspree.io/f/XXXX").
+     The script will then send the data there automatically. */
+  $$('form[data-validate]').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var ok = true;
+      $$('[required]', form).forEach(function (inp) {
+        var field = inp.closest('.field'), v = inp.value.trim(), good = v.length > 0;
+        if (good && inp.type === 'email') good = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+        if (field) field.classList.toggle('error', !good);
+        if (!good) ok = false;
+      });
+      if (!ok) { notify('Please check the highlighted fields.'); return; }
+      var success = form.dataset.success || 'Thank you! We\'ll be in touch shortly.';
+      var action = form.getAttribute('action');
+      if (action && action !== '#') {
+        fetch(action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+          .then(function (r) { notify(r.ok ? success : 'Something went wrong. Please try again.'); if (r.ok) form.reset(); })
+          .catch(function () { notify('Network error. Please try again.'); });
+      } else {
+        form.reset();
+        notify(success);
+      }
+    });
+    $$('input, textarea, select', form).forEach(function (inp) {
+      inp.addEventListener('input', function () { var f = inp.closest('.field'); if (f) f.classList.remove('error'); });
+    });
+  });
+
+  /* ---- Current year in footer ---- */
+  $$('.year').forEach(function (y) { y.textContent = new Date().getFullYear(); });
+})();
+</script><script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();var id=a.getAttribute('href').slice(1);if(!id){window.scrollTo({top:0,behavior:'smooth'});return;}var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});});
+</script>
+</body>
+</html>
