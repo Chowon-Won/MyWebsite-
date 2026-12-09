@@ -1,6 +1,6 @@
 # ViRav Studio — store website
 
-Live site: https://chowon-won.github.io/MyWebsite-/
+Live site: https://virav-studio.netlify.app/
 
 ## Add a new product
 1. Copy `products/50-website-templates/` to `products/your-product-slug/` and edit its `index.html` (name, price, Digistore24 buy link, refund period).
