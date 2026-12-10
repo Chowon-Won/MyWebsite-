@@ -26,7 +26,7 @@ window.PRODUCTS = [
     badge: "New",
     image: "products/home-strong/img/card.jpg",
     url: "products/home-strong/",
-    ds24: ""   /* <- paste the Digistore24 product ID here, e.g. "786926" */
+    ds24: "788190"   /* <- paste the Digistore24 product ID here, e.g. "786926" */
   },
   {
     slug: "keto-kickstart",
