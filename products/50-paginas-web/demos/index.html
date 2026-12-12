@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pack de 50 Páginas Web Premium — Demos en vivo</title>
+<meta name="claude:search" content="Un catálogo visual oscuro de 50 plantillas web para pequeños negocios, agrupadas en 10 sectores y 5 estilos de diseño. Filtra por categoría o estilo, busca por nicho y abre cualquier web completa como demo en vivo en vista de computadora o de teléfono.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0d12;--s:#14161e;--s2:#1c1f2a;--t:#f2f3f7;--m:#9aa0b0;--b:rgba(255,255,255,.09);--p:#7c5cff;--a:#22d3ee}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--t);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1320px,92%);margin:auto}
+header.top{padding:90px 0 50px;position:relative;overflow:hidden}
+header.top{background:radial-gradient(circle at 20% 10%,rgba(124,92,255,.32),transparent 45%),radial-gradient(circle at 85% 0%,rgba(34,211,238,.2),transparent 45%)}
+.kicker{display:inline-flex;gap:8px;align-items:center;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#c7bcff;border:1px solid rgba(124,92,255,.45);background:rgba(124,92,255,.12);padding:8px 14px;border-radius:999px}
+h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(3rem,7.5vw,6.4rem);line-height:.95;letter-spacing:-.02em;margin:26px 0 22px}
+h1 em{background:linear-gradient(90deg,#a78bfa,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--m);font-size:1.15rem;max-width:640px;line-height:1.6}
+.stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.stats div{background:var(--s);border:1px solid var(--b);border-radius:16px;padding:16px 22px}
+.stats b{display:block;font-size:1.7rem;font-weight:800}
+.stats span{color:var(--m);font-size:.88rem}
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(12,13,18,.97);border-block:1px solid var(--b);padding:16px 0}
+.toolbar .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;flex:1}
+.chip{background:var(--s);border:1px solid var(--b);color:var(--t);padding:8px 14px;border-radius:999px;font:inherit;font-size:.86rem;font-weight:500;cursor:pointer;transition:.2s}
+.chip b{color:var(--m);font-weight:600;margin-left:4px}
+.chip:hover{border-color:var(--p)}
+select,input{background:var(--s);border:1px solid var(--b);color:var(--t);padding:10px 14px;border-radius:12px;font:inherit;font-size:.9rem}
+input{min-width:220px}
+main{padding:44px 0 80px}
+.count{color:var(--m);margin-bottom:22px;font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:26px}
+.site{background:var(--s);border:1px solid var(--b);border-radius:20px;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}
+.site.hide{display:none}
+@media(hover:hover){.site:hover{transform:translateY(-6px);border-color:rgba(124,92,255,.5);box-shadow:0 30px 70px -35px rgba(124,92,255,.6)}}
+.shot{display:block;position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--s2);border-bottom:1px solid var(--b)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.open{position:absolute;inset:auto 14px 14px auto;background:rgba(12,13,18,.85);color:#fff;font-size:.82rem;font-weight:600;padding:8px 14px;border-radius:999px;opacity:0;transform:translateY(8px);transition:.25s}
+@media(hover:hover){.site:hover .open{opacity:1;transform:none}}
+@media(hover:none){.open{opacity:1;transform:none}}
+.info{padding:20px 22px 22px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.num{font-family:'Instrument Serif',serif;font-size:1.4rem;color:#c7bcff}
+.pill{font-size:.74rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--b);padding:5px 10px;border-radius:999px;color:var(--m)}
+.info h3{font-size:1.3rem;margin:6px 0 4px}
+.niche{color:var(--t);font-size:.92rem}
+.niche span{color:var(--m)}
+.meta{margin-top:14px;justify-content:flex-start;gap:14px}
+.sw{display:flex}
+.sw i{width:22px;height:22px;border-radius:50%;border:2px solid var(--s);margin-left:-6px;box-shadow:0 0 0 1px var(--b)}
+.sw i:first-child{margin-left:0}
+.fonts{color:var(--m);font-size:.84rem}
+.feat{color:var(--m);font-size:.86rem;margin-top:10px}
+code{display:block;margin-top:12px;font-size:.74rem;color:#7d8394;background:var(--bg);padding:8px 10px;border-radius:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.empty{display:none;text-align:center;color:var(--m);padding:60px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.how div{background:var(--s);border:1px solid var(--b);border-radius:16px;padding:20px}
+.how b{display:block;margin-bottom:6px}
+.how p{color:var(--m);font-size:.9rem;line-height:1.5}
+
+.actions{display:flex;gap:8px;margin-top:14px}
+.btn-demo,.btn-files{flex:1;text-align:center;padding:11px 12px;border-radius:12px;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}
+.btn-demo{background:linear-gradient(90deg,#7c5cff,#22b8ee);border:0;color:#fff}
+.btn-files{background:transparent;border:1px solid var(--b);color:var(--m)}
+.viewer{position:fixed;inset:0;z-index:100;background:#07080c;display:none;flex-direction:column}
+.viewer.is-open{display:flex}
+.vbar{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--b);background:#0f1117}
+.vbar b{flex:1;font-size:.98rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vbar button{background:var(--s2);border:1px solid var(--b);color:var(--t);border-radius:10px;padding:8px 12px;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
+.vbar button.on{background:var(--t);color:var(--bg)}
+.vbar .x{background:#fff;color:#000;min-width:40px}
+.vstage{flex:1;display:flex;justify-content:center;overflow:hidden;background:#07080c}
+.vstage iframe{width:100%;height:100%;border:0;background:#fff;transition:width .3s}
+.vstage.phone iframe{width:390px;max-width:100%;border-left:1px solid var(--b);border-right:1px solid var(--b)}
+body.lock{overflow:hidden}
+@media(hover:none){.btn-files,#vtab{display:none}}
+@media(max-width:800px){.vbar .dev{display:none}.vbar{padding:8px 10px}}
+footer{border-top:1px solid var(--b);padding:30px 0;color:var(--m);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:800px){
+ header.top{padding:54px 0 34px}
+ .how{grid-template-columns:1fr} .grid{grid-template-columns:1fr;gap:18px}
+ .stats div{padding:12px 16px;flex:1 1 40%}
+ .toolbar{padding:10px 0}
+ .chips{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px}
+ .chips::-webkit-scrollbar{display:none}
+ .chip{flex:0 0 auto;white-space:nowrap;padding:9px 14px}
+ select,input{flex:1 1 40%;min-width:0;font-size:16px}
+}
+@media(min-width:801px){.chip{white-space:nowrap}}
+select,input{font-size:16px}
+.nojs{background:#3b2a07;color:#ffe2a8;border-bottom:1px solid #6b4d0f;padding:14px 0;font-size:.95rem;line-height:1.5}
+.nojs b{color:#fff}
+html:not(.js) #layout,html:not(.js) #q,html:not(.js) #count,html:not(.js) .btn-demo,html:not(.js) .open{display:none}
+.fr{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}#c0:checked~.toolbar .lc0{background:var(--t);color:var(--bg);border-color:var(--t)}#c0:checked~.toolbar .lc0 b{color:#555}#c1:checked~.toolbar .lc1{background:var(--t);color:var(--bg);border-color:var(--t)}#c1:checked~.toolbar .lc1 b{color:#555}#c2:checked~.toolbar .lc2{background:var(--t);color:var(--bg);border-color:var(--t)}#c2:checked~.toolbar .lc2 b{color:#555}#c3:checked~.toolbar .lc3{background:var(--t);color:var(--bg);border-color:var(--t)}#c3:checked~.toolbar .lc3 b{color:#555}#c4:checked~.toolbar .lc4{background:var(--t);color:var(--bg);border-color:var(--t)}#c4:checked~.toolbar .lc4 b{color:#555}#c5:checked~.toolbar .lc5{background:var(--t);color:var(--bg);border-color:var(--t)}#c5:checked~.toolbar .lc5 b{color:#555}#c6:checked~.toolbar .lc6{background:var(--t);color:var(--bg);border-color:var(--t)}#c6:checked~.toolbar .lc6 b{color:#555}#c7:checked~.toolbar .lc7{background:var(--t);color:var(--bg);border-color:var(--t)}#c7:checked~.toolbar .lc7 b{color:#555}#c8:checked~.toolbar .lc8{background:var(--t);color:var(--bg);border-color:var(--t)}#c8:checked~.toolbar .lc8 b{color:#555}#c9:checked~.toolbar .lc9{background:var(--t);color:var(--bg);border-color:var(--t)}#c9:checked~.toolbar .lc9 b{color:#555}#c10:checked~.toolbar .lc10{background:var(--t);color:var(--bg);border-color:var(--t)}#c10:checked~.toolbar .lc10 b{color:#555}#c1:checked~main .site:not([data-ci="1"]){display:none}#c2:checked~main .site:not([data-ci="2"]){display:none}#c3:checked~main .site:not([data-ci="3"]){display:none}#c4:checked~main .site:not([data-ci="4"]){display:none}#c5:checked~main .site:not([data-ci="5"]){display:none}#c6:checked~main .site:not([data-ci="6"]){display:none}#c7:checked~main .site:not([data-ci="7"]){display:none}#c8:checked~main .site:not([data-ci="8"]){display:none}#c9:checked~main .site:not([data-ci="9"]){display:none}#c10:checked~main .site:not([data-ci="10"]){display:none}
+
+.btn-files,#vtab{display:none!important}
+</style>
+<script>document.documentElement.className+=' js';</script>
+</head>
+<body>
+
+<input type="radio" name="cat" id="c0" class="fr" value="all" checked><input type="radio" name="cat" id="c1" class="fr" value="Restaurants &amp; Food"><input type="radio" name="cat" id="c2" class="fr" value="Health &amp; Wellness"><input type="radio" name="cat" id="c3" class="fr" value="Beauty &amp; Fashion"><input type="radio" name="cat" id="c4" class="fr" value="Professional Services"><input type="radio" name="cat" id="c5" class="fr" value="Real Estate &amp; Construction"><input type="radio" name="cat" id="c6" class="fr" value="Technology &amp; Startups"><input type="radio" name="cat" id="c7" class="fr" value="Education"><input type="radio" name="cat" id="c8" class="fr" value="Creative &amp; Portfolio"><input type="radio" name="cat" id="c9" class="fr" value="Events &amp; Travel"><input type="radio" name="cat" id="c10" class="fr" value="Automotive &amp; Local Services">
+<header class="top"><div class="wrap">
+  <a href="../index.html" style="color:#c7bcff;text-decoration:none;font-size:.9rem">← Volver al producto</a><br><br><span class="kicker">✦ Demos en vivo</span>
+  <h1>Pack de<br><em>50 Páginas Web</em> Premium</h1>
+  <p class="lead">Explora cada diseño, filtra por sector o estilo y abre cualquier demo en vivo con un clic. Elige el que mejor encaje con tu negocio, o el de tu cliente, y hazlo tuyo en minutos.</p>
+  <div class="stats"><div><b>50</b><span>Webs completas</span></div><div><b>10</b><span>Sectores</span></div><div><b>5</b><span>Estilos de diseño</span></div><div><b>100%</b><span>Responsivas · Sin programar</span></div></div>
+  <div class="how">
+    <div><b>1 · Elige</b><p>Usa los filtros y toca cualquier vista previa o “Demo en vivo” para probar la web completa: funciona en teléfono, tablet y computadora.</p></div>
+    <div><b>2 · Personaliza</b><p>Abre la carpeta que aparece en la tarjeta. Cambia colores, textos e imágenes siguiendo la Guía de personalización.</p></div>
+    <div><b>3 · Publica</b><p>Sube la carpeta a cualquier hosting (Netlify, GitHub Pages, cPanel…). Consulta la Guía de instalación.</p></div>
+  </div>
+</div></header>
+<div class="toolbar"><div class="wrap">
+  <div class="chips"><label for="c0" class="chip lc0">Las 50</label><label for="c1" class="chip lc1">Restaurantes y comida <b>5</b></label><label for="c2" class="chip lc2">Salud y bienestar <b>5</b></label><label for="c3" class="chip lc3">Belleza y moda <b>5</b></label><label for="c4" class="chip lc4">Servicios profesionales <b>5</b></label><label for="c5" class="chip lc5">Inmobiliaria y construcción <b>5</b></label><label for="c6" class="chip lc6">Tecnología y startups <b>5</b></label><label for="c7" class="chip lc7">Educación <b>5</b></label><label for="c8" class="chip lc8">Creativos y portafolio <b>5</b></label><label for="c9" class="chip lc9">Eventos y viajes <b>5</b></label><label for="c10" class="chip lc10">Automotriz y servicios locales <b>5</b></label></div>
+  <select id="layout" aria-label="Filtrar por estilo"><option value="all">Todos los estilos</option><option value="Split">Dividido</option><option value="Centered">Centrado</option><option value="Editorial">Editorial</option><option value="Dark Premium">Oscuro premium</option><option value="Bold">Atrevido</option></select>
+  <input id="q" type="search" placeholder="Buscar: dentista, gimnasio, hotel…" aria-label="Buscar">
+</div></div>
+<main><div class="wrap">
+  <p class="count" id="count">Mostrando 50 webs</p>
+  <div class="grid" id="grid">
+    <article class="site" data-ci="1" data-cat="Restaurants &amp; Food" data-layout="Editorial" data-q="olivo italian restaurant restaurants &amp; food restaurante italiano restaurantes y comida restaurante">
+      <a class="shot" href="websites/01-restaurants-food/01-olivo-italian-restaurant/index.html" data-demo="01" data-name="Olivo" aria-label="Abrir la demo en vivo de Olivo">
+        <img src="thumbs/01.jpg" alt="Vista previa de la web de Olivo" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#01</span><span class="pill">Editorial</span></div>
+        <h3>Olivo</h3>
+        <p class="niche">Restaurante italiano · <span>Restaurantes y comida</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#7a2e1d"></i><i style="background:#c8963e"></i><i style="background:#f2ebe3"></i></span>
+          <span class="fonts">Cormorant Garamond + Jost</span>
+        </div>
+        <p class="feat">★ Menú / lista de precios con pestañas</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="01" data-name="Olivo">▶ Demo en vivo</button><a class="btn-files" href="websites/01-restaurants-food/01-olivo-italian-restaurant/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/01-restaurants-food/01-olivo-italian-restaurant/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="1" data-cat="Restaurants &amp; Food" data-layout="Split" data-q="brew &amp; bloom specialty coffee shop restaurants &amp; food cafetería de especialidad brew &amp; bloom restaurantes y comida restaurante">
+      <a class="shot" href="websites/01-restaurants-food/02-brew-bloom-coffee-shop/index.html" data-demo="02" data-name="Brew &amp; Bloom" aria-label="Abrir la demo en vivo de Brew &amp; Bloom">
+        <img src="thumbs/02.jpg" alt="Vista previa de la web de Brew &amp; Bloom" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#02</span><span class="pill">Dividido</span></div>
+        <h3>Brew &amp; Bloom</h3>
+        <p class="niche">Cafetería de especialidad · <span>Restaurantes y comida</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#3f6b4f"></i><i style="background:#e2a35b"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Outfit + Inter</span>
+        </div>
+        <p class="feat">★ Menú / lista de precios con pestañas</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="02" data-name="Brew &amp; Bloom">▶ Demo en vivo</button><a class="btn-files" href="websites/01-restaurants-food/02-brew-bloom-coffee-shop/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/01-restaurants-food/02-brew-bloom-coffee-shop/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="1" data-cat="Restaurants &amp; Food" data-layout="Bold" data-q="forno rosso pizzeria restaurants &amp; food pizzería restaurantes y comida restaurante pizza">
+      <a class="shot" href="websites/01-restaurants-food/03-forno-rosso-pizzeria/index.html" data-demo="03" data-name="Forno Rosso" aria-label="Abrir la demo en vivo de Forno Rosso">
+        <img src="thumbs/03.jpg" alt="Vista previa de la web de Forno Rosso" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#03</span><span class="pill">Atrevido</span></div>
+        <h3>Forno Rosso</h3>
+        <p class="niche">Pizzería · <span>Restaurantes y comida</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#d7261e"></i><i style="background:#ffc93c"></i><i style="background:#fff8e5"></i></span>
+          <span class="fonts">Archivo Black + Archivo</span>
+        </div>
+        <p class="feat">★ Menú / lista de precios con pestañas</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="03" data-name="Forno Rosso">▶ Demo en vivo</button><a class="btn-files" href="websites/01-restaurants-food/03-forno-rosso-pizzeria/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/01-restaurants-food/03-forno-rosso-pizzeria/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="1" data-cat="Restaurants &amp; Food" data-layout="Centered" data-q="golden crumb artisan bakery restaurants &amp; food panadería artesanal restaurantes y comida restaurante">
+      <a class="shot" href="websites/01-restaurants-food/04-golden-crumb-bakery/index.html" data-demo="04" data-name="Golden Crumb" aria-label="Abrir la demo en vivo de Golden Crumb">
+        <img src="thumbs/04.jpg" alt="Vista previa de la web de Golden Crumb" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#04</span><span class="pill">Centrado</span></div>
+        <h3>Golden Crumb</h3>
+        <p class="niche">Panadería artesanal · <span>Restaurantes y comida</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#b5651d"></i><i style="background:#f1c27d"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Fraunces + Manrope</span>
+        </div>
+        <p class="feat">★ Menú / lista de precios con pestañas</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="04" data-name="Golden Crumb">▶ Demo en vivo</button><a class="btn-files" href="websites/01-restaurants-food/04-golden-crumb-bakery/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/01-restaurants-food/04-golden-crumb-bakery/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="1" data-cat="Restaurants &amp; Food" data-layout="Dark Premium" data-q="umami house sushi bar restaurants &amp; food barra de sushi restaurantes y comida restaurante">
+      <a class="shot" href="websites/01-restaurants-food/05-umami-house-sushi-bar/index.html" data-demo="05" data-name="Umami House" aria-label="Abrir la demo en vivo de Umami House">
+        <img src="thumbs/05.jpg" alt="Vista previa de la web de Umami House" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#05</span><span class="pill">Oscuro premium</span></div>
+        <h3>Umami House</h3>
+        <p class="niche">Barra de sushi · <span>Restaurantes y comida</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#e94e3c"></i><i style="background:#f4c06a"></i><i style="background:#150e12"></i></span>
+          <span class="fonts">Syne + Inter</span>
+        </div>
+        <p class="feat">★ Menú / lista de precios con pestañas</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="05" data-name="Umami House">▶ Demo en vivo</button><a class="btn-files" href="websites/01-restaurants-food/05-umami-house-sushi-bar/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/01-restaurants-food/05-umami-house-sushi-bar/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="2" data-cat="Health &amp; Wellness" data-layout="Split" data-q="vitalis medical medical clinic health &amp; wellness clínica médica salud y bienestar">
+      <a class="shot" href="websites/02-health-wellness/06-vitalis-medical-clinic/index.html" data-demo="06" data-name="Vitalis Medical" aria-label="Abrir la demo en vivo de Vitalis Medical">
+        <img src="thumbs/06.jpg" alt="Vista previa de la web de Vitalis Medical" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#06</span><span class="pill">Dividido</span></div>
+        <h3>Vitalis Medical</h3>
+        <p class="niche">Clínica médica · <span>Salud y bienestar</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#0e7c86"></i><i style="background:#5cc8a8"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Plus Jakarta Sans</span>
+        </div>
+        <p class="feat">★ Miembros del equipo</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="06" data-name="Vitalis Medical">▶ Demo en vivo</button><a class="btn-files" href="websites/02-health-wellness/06-vitalis-medical-clinic/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/02-health-wellness/06-vitalis-medical-clinic/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="2" data-cat="Health &amp; Wellness" data-layout="Centered" data-q="brightsmile dental dental clinic health &amp; wellness clínica dental salud y bienestar dentista odontólogo">
+      <a class="shot" href="websites/02-health-wellness/07-brightsmile-dental/index.html" data-demo="07" data-name="BrightSmile Dental" aria-label="Abrir la demo en vivo de BrightSmile Dental">
+        <img src="thumbs/07.jpg" alt="Vista previa de la web de BrightSmile Dental" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#07</span><span class="pill">Centrado</span></div>
+        <h3>BrightSmile Dental</h3>
+        <p class="niche">Clínica dental · <span>Salud y bienestar</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#2563eb"></i><i style="background:#38bdf8"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Lexend</span>
+        </div>
+        <p class="feat">★ Proceso paso a paso</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="07" data-name="BrightSmile Dental">▶ Demo en vivo</button><a class="btn-files" href="websites/02-health-wellness/07-brightsmile-dental/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/02-health-wellness/07-brightsmile-dental/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="2" data-cat="Health &amp; Wellness" data-layout="Dark Premium" data-q="iron pulse gym &amp; fitness center health &amp; wellness gimnasio y centro fitness salud y bienestar gimnasio">
+      <a class="shot" href="websites/02-health-wellness/08-iron-pulse-gym/index.html" data-demo="08" data-name="Iron Pulse" aria-label="Abrir la demo en vivo de Iron Pulse">
+        <img src="thumbs/08.jpg" alt="Vista previa de la web de Iron Pulse" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#08</span><span class="pill">Oscuro premium</span></div>
+        <h3>Iron Pulse</h3>
+        <p class="niche">Gimnasio y centro fitness · <span>Salud y bienestar</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#c6ff3d"></i><i style="background:#3dd6ff"></i><i style="background:#131712"></i></span>
+          <span class="fonts">Bebas Neue + Inter</span>
+        </div>
+        <p class="feat">★ Horario de clases con pestañas</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="08" data-name="Iron Pulse">▶ Demo en vivo</button><a class="btn-files" href="websites/02-health-wellness/08-iron-pulse-gym/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/02-health-wellness/08-iron-pulse-gym/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="2" data-cat="Health &amp; Wellness" data-layout="Editorial" data-q="lotus flow yoga studio &amp; spa health &amp; wellness estudio de yoga y spa salud y bienestar">
+      <a class="shot" href="websites/02-health-wellness/09-lotus-flow-yoga-spa/index.html" data-demo="09" data-name="Lotus Flow" aria-label="Abrir la demo en vivo de Lotus Flow">
+        <img src="thumbs/09.jpg" alt="Vista previa de la web de Lotus Flow" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#09</span><span class="pill">Editorial</span></div>
+        <h3>Lotus Flow</h3>
+        <p class="niche">Estudio de yoga y spa · <span>Salud y bienestar</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#5b7c6a"></i><i style="background:#d9a88f"></i><i style="background:#f1ede5"></i></span>
+          <span class="fonts">DM Serif Display + DM Sans</span>
+        </div>
+        <p class="feat">★ Horario de clases con pestañas</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="09" data-name="Lotus Flow">▶ Demo en vivo</button><a class="btn-files" href="websites/02-health-wellness/09-lotus-flow-yoga-spa/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/02-health-wellness/09-lotus-flow-yoga-spa/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="2" data-cat="Health &amp; Wellness" data-layout="Bold" data-q="nourish nutritionist &amp; dietitian health &amp; wellness nutricionista salud y bienestar">
+      <a class="shot" href="websites/02-health-wellness/10-nourish-nutritionist/index.html" data-demo="10" data-name="Nourish" aria-label="Abrir la demo en vivo de Nourish">
+        <img src="thumbs/10.jpg" alt="Vista previa de la web de Nourish" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#10</span><span class="pill">Atrevido</span></div>
+        <h3>Nourish</h3>
+        <p class="niche">Nutricionista · <span>Salud y bienestar</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#ff6b4a"></i><i style="background:#9be15d"></i><i style="background:#f6fae8"></i></span>
+          <span class="fonts">Lilita One + Nunito</span>
+        </div>
+        <p class="feat">★ Planes de precios</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="10" data-name="Nourish">▶ Demo en vivo</button><a class="btn-files" href="websites/02-health-wellness/10-nourish-nutritionist/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/02-health-wellness/10-nourish-nutritionist/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="3" data-cat="Beauty &amp; Fashion" data-layout="Editorial" data-q="velvet salon hair salon beauty &amp; fashion salón de belleza belleza y moda veterinario mascotas peluquería">
+      <a class="shot" href="websites/03-beauty-fashion/11-velvet-hair-salon/index.html" data-demo="11" data-name="Velvet Salon" aria-label="Abrir la demo en vivo de Velvet Salon">
+        <img src="thumbs/11.jpg" alt="Vista previa de la web de Velvet Salon" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#11</span><span class="pill">Editorial</span></div>
+        <h3>Velvet Salon</h3>
+        <p class="niche">Salón de belleza · <span>Belleza y moda</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#8c4a5c"></i><i style="background:#e8b4a0"></i><i style="background:#f3ece5"></i></span>
+          <span class="fonts">Playfair Display + Inter</span>
+        </div>
+        <p class="feat">★ Menú / lista de precios con pestañas</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="11" data-name="Velvet Salon">▶ Demo en vivo</button><a class="btn-files" href="websites/03-beauty-fashion/11-velvet-hair-salon/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/03-beauty-fashion/11-velvet-hair-salon/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="3" data-cat="Beauty &amp; Fashion" data-layout="Bold" data-q="kings cut barbershop beauty &amp; fashion barbería belleza y moda barbero">
+      <a class="shot" href="websites/03-beauty-fashion/12-kings-cut-barbershop/index.html" data-demo="12" data-name="Kings Cut" aria-label="Abrir la demo en vivo de Kings Cut">
+        <img src="thumbs/12.jpg" alt="Vista previa de la web de Kings Cut" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#12</span><span class="pill">Atrevido</span></div>
+        <h3>Kings Cut</h3>
+        <p class="niche">Barbería · <span>Belleza y moda</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#1f3a93"></i><i style="background:#f2b705"></i><i style="background:#fef7e0"></i></span>
+          <span class="fonts">Anton + Inter</span>
+        </div>
+        <p class="feat">★ Menú / lista de precios con pestañas</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="12" data-name="Kings Cut">▶ Demo en vivo</button><a class="btn-files" href="websites/03-beauty-fashion/12-kings-cut-barbershop/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/03-beauty-fashion/12-kings-cut-barbershop/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="3" data-cat="Beauty &amp; Fashion" data-layout="Centered" data-q="maison nova clothing boutique beauty &amp; fashion boutique de ropa belleza y moda">
+      <a class="shot" href="websites/03-beauty-fashion/13-maison-nova-boutique/index.html" data-demo="13" data-name="Maison Nova" aria-label="Abrir la demo en vivo de Maison Nova">
+        <img src="thumbs/13.jpg" alt="Vista previa de la web de Maison Nova" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#13</span><span class="pill">Centrado</span></div>
+        <h3>Maison Nova</h3>
+        <p class="niche">Boutique de ropa · <span>Belleza y moda</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#1d1d1f"></i><i style="background:#c9a27e"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Urbanist</span>
+        </div>
+        <p class="feat">★ Catálogo / productos / cursos</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="13" data-name="Maison Nova">▶ Demo en vivo</button><a class="btn-files" href="websites/03-beauty-fashion/13-maison-nova-boutique/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/03-beauty-fashion/13-maison-nova-boutique/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="3" data-cat="Beauty &amp; Fashion" data-layout="Split" data-q="glow studio nail &amp; beauty studio beauty &amp; fashion estudio de uñas y belleza belleza y moda">
+      <a class="shot" href="websites/03-beauty-fashion/14-glow-studio-nails-beauty/index.html" data-demo="14" data-name="Glow Studio" aria-label="Abrir la demo en vivo de Glow Studio">
+        <img src="thumbs/14.jpg" alt="Vista previa de la web de Glow Studio" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#14</span><span class="pill">Dividido</span></div>
+        <h3>Glow Studio</h3>
+        <p class="niche">Estudio de uñas y belleza · <span>Belleza y moda</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#d63384"></i><i style="background:#ffb3c7"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Poppins</span>
+        </div>
+        <p class="feat">★ Galería con filtros + lightbox</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="14" data-name="Glow Studio">▶ Demo en vivo</button><a class="btn-files" href="websites/03-beauty-fashion/14-glow-studio-nails-beauty/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/03-beauty-fashion/14-glow-studio-nails-beauty/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="3" data-cat="Beauty &amp; Fashion" data-layout="Dark Premium" data-q="aurum fine jewelry beauty &amp; fashion joyería fina belleza y moda">
+      <a class="shot" href="websites/03-beauty-fashion/15-aurum-fine-jewelry/index.html" data-demo="15" data-name="Aurum" aria-label="Abrir la demo en vivo de Aurum">
+        <img src="thumbs/15.jpg" alt="Vista previa de la web de Aurum" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#15</span><span class="pill">Oscuro premium</span></div>
+        <h3>Aurum</h3>
+        <p class="niche">Joyería fina · <span>Belleza y moda</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#d4af37"></i><i style="background:#f3e5ab"></i><i style="background:#141312"></i></span>
+          <span class="fonts">Cormorant Garamond + Inter</span>
+        </div>
+        <p class="feat">★ Catálogo / productos / cursos</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="15" data-name="Aurum">▶ Demo en vivo</button><a class="btn-files" href="websites/03-beauty-fashion/15-aurum-fine-jewelry/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/03-beauty-fashion/15-aurum-fine-jewelry/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="4" data-cat="Professional Services" data-layout="Editorial" data-q="sterling &amp; associates law firm professional services despacho de abogados sterling &amp; associates abogado abogados">
+      <a class="shot" href="websites/04-professional-services/16-sterling-law-firm/index.html" data-demo="16" data-name="Sterling &amp; Associates" aria-label="Abrir la demo en vivo de Sterling &amp; Associates">
+        <img src="thumbs/16.jpg" alt="Vista previa de la web de Sterling &amp; Associates" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#16</span><span class="pill">Editorial</span></div>
+        <h3>Sterling &amp; Associates</h3>
+        <p class="niche">Despacho de abogados · <span>Servicios profesionales</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#1b2a41"></i><i style="background:#b08d57"></i><i style="background:#efebe4"></i></span>
+          <span class="fonts">Libre Baskerville + Source Sans 3</span>
+        </div>
+        <p class="feat">★ Miembros del equipo</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="16" data-name="Sterling &amp; Associates">▶ Demo en vivo</button><a class="btn-files" href="websites/04-professional-services/16-sterling-law-firm/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/04-professional-services/16-sterling-law-firm/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="4" data-cat="Professional Services" data-layout="Split" data-q="ledger pro accounting firm professional services firma de contabilidad">
+      <a class="shot" href="websites/04-professional-services/17-ledger-pro-accounting/index.html" data-demo="17" data-name="Ledger Pro" aria-label="Abrir la demo en vivo de Ledger Pro">
+        <img src="thumbs/17.jpg" alt="Vista previa de la web de Ledger Pro" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#17</span><span class="pill">Dividido</span></div>
+        <h3>Ledger Pro</h3>
+        <p class="niche">Firma de contabilidad · <span>Servicios profesionales</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#0f766e"></i><i style="background:#84cc16"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Sora + Inter</span>
+        </div>
+        <p class="feat">★ Planes de precios</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="17" data-name="Ledger Pro">▶ Demo en vivo</button><a class="btn-files" href="websites/04-professional-services/17-ledger-pro-accounting/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/04-professional-services/17-ledger-pro-accounting/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="4" data-cat="Professional Services" data-layout="Centered" data-q="northpoint business consulting professional services consultoría de negocios">
+      <a class="shot" href="websites/04-professional-services/18-northpoint-consulting/index.html" data-demo="18" data-name="Northpoint" aria-label="Abrir la demo en vivo de Northpoint">
+        <img src="thumbs/18.jpg" alt="Vista previa de la web de Northpoint" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#18</span><span class="pill">Centrado</span></div>
+        <h3>Northpoint</h3>
+        <p class="niche">Consultoría de negocios · <span>Servicios profesionales</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#4338ca"></i><i style="background:#06b6d4"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Manrope</span>
+        </div>
+        <p class="feat">★ Proceso paso a paso</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="18" data-name="Northpoint">▶ Demo en vivo</button><a class="btn-files" href="websites/04-professional-services/18-northpoint-consulting/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/04-professional-services/18-northpoint-consulting/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="4" data-cat="Professional Services" data-layout="Bold" data-q="shieldwise insurance agency professional services agencia de seguros">
+      <a class="shot" href="websites/04-professional-services/19-shieldwise-insurance/index.html" data-demo="19" data-name="Shieldwise" aria-label="Abrir la demo en vivo de Shieldwise">
+        <img src="thumbs/19.jpg" alt="Vista previa de la web de Shieldwise" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#19</span><span class="pill">Atrevido</span></div>
+        <h3>Shieldwise</h3>
+        <p class="niche">Agencia de seguros · <span>Servicios profesionales</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#0057ff"></i><i style="background:#ffd60a"></i><i style="background:#fff9e1"></i></span>
+          <span class="fonts">Rubik</span>
+        </div>
+        <p class="feat">★ Planes de precios</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="19" data-name="Shieldwise">▶ Demo en vivo</button><a class="btn-files" href="websites/04-professional-services/19-shieldwise-insurance/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/04-professional-services/19-shieldwise-insurance/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="4" data-cat="Professional Services" data-layout="Dark Premium" data-q="atelier forma architecture studio professional services estudio de arquitectura">
+      <a class="shot" href="websites/04-professional-services/20-atelier-forma-architects/index.html" data-demo="20" data-name="Atelier Forma" aria-label="Abrir la demo en vivo de Atelier Forma">
+        <img src="thumbs/20.jpg" alt="Vista previa de la web de Atelier Forma" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#20</span><span class="pill">Oscuro premium</span></div>
+        <h3>Atelier Forma</h3>
+        <p class="niche">Estudio de arquitectura · <span>Servicios profesionales</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#e8e4dc"></i><i style="background:#ff7a45"></i><i style="background:#15161a"></i></span>
+          <span class="fonts">Space Grotesk + Inter</span>
+        </div>
+        <p class="feat">★ Galería con filtros + lightbox</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="20" data-name="Atelier Forma">▶ Demo en vivo</button><a class="btn-files" href="websites/04-professional-services/20-atelier-forma-architects/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/04-professional-services/20-atelier-forma-architects/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="5" data-cat="Real Estate &amp; Construction" data-layout="Split" data-q="haven realty real estate agency real estate &amp; construction agencia inmobiliaria inmobiliaria y construcción bienes raíces">
+      <a class="shot" href="websites/05-real-estate-construction/21-haven-realty/index.html" data-demo="21" data-name="Haven Realty" aria-label="Abrir la demo en vivo de Haven Realty">
+        <img src="thumbs/21.jpg" alt="Vista previa de la web de Haven Realty" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#21</span><span class="pill">Dividido</span></div>
+        <h3>Haven Realty</h3>
+        <p class="niche">Agencia inmobiliaria · <span>Inmobiliaria y construcción</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#14532d"></i><i style="background:#d4a373"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Outfit + Inter</span>
+        </div>
+        <p class="feat">★ Catálogo / productos / cursos</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="21" data-name="Haven Realty">▶ Demo en vivo</button><a class="btn-files" href="websites/05-real-estate-construction/21-haven-realty/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/05-real-estate-construction/21-haven-realty/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="5" data-cat="Real Estate &amp; Construction" data-layout="Bold" data-q="solid ground construction company real estate &amp; construction constructora inmobiliaria y construcción bienes raíces">
+      <a class="shot" href="websites/05-real-estate-construction/22-solid-ground-builders/index.html" data-demo="22" data-name="Solid Ground" aria-label="Abrir la demo en vivo de Solid Ground">
+        <img src="thumbs/22.jpg" alt="Vista previa de la web de Solid Ground" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#22</span><span class="pill">Atrevido</span></div>
+        <h3>Solid Ground</h3>
+        <p class="niche">Constructora · <span>Inmobiliaria y construcción</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#f97316"></i><i style="background:#1e293b"></i><i style="background:#ebeae5"></i></span>
+          <span class="fonts">Archivo Black + Archivo</span>
+        </div>
+        <p class="feat">★ Proceso paso a paso</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="22" data-name="Solid Ground">▶ Demo en vivo</button><a class="btn-files" href="websites/05-real-estate-construction/22-solid-ground-builders/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/05-real-estate-construction/22-solid-ground-builders/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="5" data-cat="Real Estate &amp; Construction" data-layout="Editorial" data-q="nest interiors interior design studio real estate &amp; construction estudio de interiorismo inmobiliaria y construcción bienes raíces">
+      <a class="shot" href="websites/05-real-estate-construction/23-nest-interior-design/index.html" data-demo="23" data-name="Nest Interiors" aria-label="Abrir la demo en vivo de Nest Interiors">
+        <img src="thumbs/23.jpg" alt="Vista previa de la web de Nest Interiors" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#23</span><span class="pill">Editorial</span></div>
+        <h3>Nest Interiors</h3>
+        <p class="niche">Estudio de interiorismo · <span>Inmobiliaria y construcción</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#6b4e3d"></i><i style="background:#a3b18a"></i><i style="background:#f2ece4"></i></span>
+          <span class="fonts">Fraunces + Manrope</span>
+        </div>
+        <p class="feat">★ Galería con filtros + lightbox</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="23" data-name="Nest Interiors">▶ Demo en vivo</button><a class="btn-files" href="websites/05-real-estate-construction/23-nest-interior-design/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/05-real-estate-construction/23-nest-interior-design/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="5" data-cat="Real Estate &amp; Construction" data-layout="Centered" data-q="profix home plumbing &amp; home repair real estate &amp; construction plomería y reparaciones inmobiliaria y construcción bienes raíces">
+      <a class="shot" href="websites/05-real-estate-construction/24-profix-home-services/index.html" data-demo="24" data-name="ProFix Home" aria-label="Abrir la demo en vivo de ProFix Home">
+        <img src="thumbs/24.jpg" alt="Vista previa de la web de ProFix Home" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#24</span><span class="pill">Centrado</span></div>
+        <h3>ProFix Home</h3>
+        <p class="niche">Plomería y reparaciones · <span>Inmobiliaria y construcción</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#0369a1"></i><i style="background:#f59e0b"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Montserrat + Open Sans</span>
+        </div>
+        <p class="feat">★ Planes de precios</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="24" data-name="ProFix Home">▶ Demo en vivo</button><a class="btn-files" href="websites/05-real-estate-construction/24-profix-home-services/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/05-real-estate-construction/24-profix-home-services/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="5" data-cat="Real Estate &amp; Construction" data-layout="Dark Premium" data-q="coastline stays vacation rentals real estate &amp; construction alquiler vacacional inmobiliaria y construcción bienes raíces">
+      <a class="shot" href="websites/05-real-estate-construction/25-coastline-stays/index.html" data-demo="25" data-name="Coastline Stays" aria-label="Abrir la demo en vivo de Coastline Stays">
+        <img src="thumbs/25.jpg" alt="Vista previa de la web de Coastline Stays" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#25</span><span class="pill">Oscuro premium</span></div>
+        <h3>Coastline Stays</h3>
+        <p class="niche">Alquiler vacacional · <span>Inmobiliaria y construcción</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#2dd4bf"></i><i style="background:#fbbf24"></i><i style="background:#0c1519"></i></span>
+          <span class="fonts">Unbounded + Inter</span>
+        </div>
+        <p class="feat">★ Catálogo / productos / cursos</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="25" data-name="Coastline Stays">▶ Demo en vivo</button><a class="btn-files" href="websites/05-real-estate-construction/25-coastline-stays/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/05-real-estate-construction/25-coastline-stays/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="6" data-cat="Technology &amp; Startups" data-layout="Centered" data-q="flowbase saas product technology &amp; startups producto saas tecnología y startups">
+      <a class="shot" href="websites/06-technology-startups/26-flowbase-saas/index.html" data-demo="26" data-name="Flowbase" aria-label="Abrir la demo en vivo de Flowbase">
+        <img src="thumbs/26.jpg" alt="Vista previa de la web de Flowbase" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#26</span><span class="pill">Centrado</span></div>
+        <h3>Flowbase</h3>
+        <p class="niche">Producto SaaS · <span>Tecnología y startups</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#6d28d9"></i><i style="background:#ec4899"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Plus Jakarta Sans + Inter</span>
+        </div>
+        <p class="feat">★ Planes de precios</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="26" data-name="Flowbase">▶ Demo en vivo</button><a class="btn-files" href="websites/06-technology-startups/26-flowbase-saas/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/06-technology-startups/26-flowbase-saas/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="6" data-cat="Technology &amp; Startups" data-layout="Bold" data-q="pocketly mobile app landing technology &amp; startups landing de app móvil tecnología y startups">
+      <a class="shot" href="websites/06-technology-startups/27-pocketly-mobile-app/index.html" data-demo="27" data-name="Pocketly" aria-label="Abrir la demo en vivo de Pocketly">
+        <img src="thumbs/27.jpg" alt="Vista previa de la web de Pocketly" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#27</span><span class="pill">Atrevido</span></div>
+        <h3>Pocketly</h3>
+        <p class="niche">Landing de app móvil · <span>Tecnología y startups</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#7c3aed"></i><i style="background:#22d3ee"></i><i style="background:#ebf9f5"></i></span>
+          <span class="fonts">Bricolage Grotesque + Inter</span>
+        </div>
+        <p class="feat">★ Proceso paso a paso</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="27" data-name="Pocketly">▶ Demo en vivo</button><a class="btn-files" href="websites/06-technology-startups/27-pocketly-mobile-app/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/06-technology-startups/27-pocketly-mobile-app/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="6" data-cat="Technology &amp; Startups" data-layout="Split" data-q="amplify digital marketing agency technology &amp; startups agencia de marketing digital tecnología y startups">
+      <a class="shot" href="websites/06-technology-startups/28-amplify-digital-agency/index.html" data-demo="28" data-name="Amplify" aria-label="Abrir la demo en vivo de Amplify">
+        <img src="thumbs/28.jpg" alt="Vista previa de la web de Amplify" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#28</span><span class="pill">Dividido</span></div>
+        <h3>Amplify</h3>
+        <p class="niche">Agencia de marketing digital · <span>Tecnología y startups</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#ff3d68"></i><i style="background:#ffb020"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Sora + Inter</span>
+        </div>
+        <p class="feat">★ Galería con filtros + lightbox</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="28" data-name="Amplify">▶ Demo en vivo</button><a class="btn-files" href="websites/06-technology-startups/28-amplify-digital-agency/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/06-technology-startups/28-amplify-digital-agency/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="6" data-cat="Technology &amp; Startups" data-layout="Editorial" data-q="pixelcraft web design studio technology &amp; startups estudio de diseño web tecnología y startups">
+      <a class="shot" href="websites/06-technology-startups/29-pixelcraft-web-studio/index.html" data-demo="29" data-name="Pixelcraft" aria-label="Abrir la demo en vivo de Pixelcraft">
+        <img src="thumbs/29.jpg" alt="Vista previa de la web de Pixelcraft" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#29</span><span class="pill">Editorial</span></div>
+        <h3>Pixelcraft</h3>
+        <p class="niche">Estudio de diseño web · <span>Tecnología y startups</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#111827"></i><i style="background:#ff5a36"></i><i style="background:#efeae3"></i></span>
+          <span class="fonts">DM Serif Display + DM Sans</span>
+        </div>
+        <p class="feat">★ Planes de precios</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="29" data-name="Pixelcraft">▶ Demo en vivo</button><a class="btn-files" href="websites/06-technology-startups/29-pixelcraft-web-studio/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/06-technology-startups/29-pixelcraft-web-studio/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="6" data-cat="Technology &amp; Startups" data-layout="Dark Premium" data-q="cybernest it &amp; cybersecurity technology &amp; startups ti y ciberseguridad tecnología y startups">
+      <a class="shot" href="websites/06-technology-startups/30-cybernest-it-security/index.html" data-demo="30" data-name="CyberNest" aria-label="Abrir la demo en vivo de CyberNest">
+        <img src="thumbs/30.jpg" alt="Vista previa de la web de CyberNest" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#30</span><span class="pill">Oscuro premium</span></div>
+        <h3>CyberNest</h3>
+        <p class="niche">TI y ciberseguridad · <span>Tecnología y startups</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#22c55e"></i><i style="background:#3b82f6"></i><i style="background:#0b1414"></i></span>
+          <span class="fonts">Space Grotesk + Inter</span>
+        </div>
+        <p class="feat">★ Catálogo / productos / cursos</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="30" data-name="CyberNest">▶ Demo en vivo</button><a class="btn-files" href="websites/06-technology-startups/30-cybernest-it-security/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/06-technology-startups/30-cybernest-it-security/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="7" data-cat="Education" data-layout="Split" data-q="lingua bridge language academy education academia de idiomas educación">
+      <a class="shot" href="websites/07-education/31-lingua-bridge-language-academy/index.html" data-demo="31" data-name="Lingua Bridge" aria-label="Abrir la demo en vivo de Lingua Bridge">
+        <img src="thumbs/31.jpg" alt="Vista previa de la web de Lingua Bridge" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#31</span><span class="pill">Dividido</span></div>
+        <h3>Lingua Bridge</h3>
+        <p class="niche">Academia de idiomas · <span>Educación</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#1d4ed8"></i><i style="background:#f43f5e"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Nunito</span>
+        </div>
+        <p class="feat">★ Catálogo / productos / cursos</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="31" data-name="Lingua Bridge">▶ Demo en vivo</button><a class="btn-files" href="websites/07-education/31-lingua-bridge-language-academy/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/07-education/31-lingua-bridge-language-academy/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="7" data-cat="Education" data-layout="Dark Premium" data-q="skillforge online course platform education plataforma de cursos online educación">
+      <a class="shot" href="websites/07-education/32-skillforge-online-courses/index.html" data-demo="32" data-name="SkillForge" aria-label="Abrir la demo en vivo de SkillForge">
+        <img src="thumbs/32.jpg" alt="Vista previa de la web de SkillForge" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#32</span><span class="pill">Oscuro premium</span></div>
+        <h3>SkillForge</h3>
+        <p class="niche">Plataforma de cursos online · <span>Educación</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#a78bfa"></i><i style="background:#f472b6"></i><i style="background:#12111c"></i></span>
+          <span class="fonts">Sora + Inter</span>
+        </div>
+        <p class="feat">★ Catálogo / productos / cursos</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="32" data-name="SkillForge">▶ Demo en vivo</button><a class="btn-files" href="websites/07-education/32-skillforge-online-courses/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/07-education/32-skillforge-online-courses/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="7" data-cat="Education" data-layout="Centered" data-q="little oaks academy school &amp; kindergarten education escuela y preescolar educación colegio">
+      <a class="shot" href="websites/07-education/33-little-oaks-academy/index.html" data-demo="33" data-name="Little Oaks Academy" aria-label="Abrir la demo en vivo de Little Oaks Academy">
+        <img src="thumbs/33.jpg" alt="Vista previa de la web de Little Oaks Academy" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#33</span><span class="pill">Centrado</span></div>
+        <h3>Little Oaks Academy</h3>
+        <p class="niche">Escuela y preescolar · <span>Educación</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#16a34a"></i><i style="background:#facc15"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Quicksand + Nunito</span>
+        </div>
+        <p class="feat">★ Miembros del equipo</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="33" data-name="Little Oaks Academy">▶ Demo en vivo</button><a class="btn-files" href="websites/07-education/33-little-oaks-academy/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/07-education/33-little-oaks-academy/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="7" data-cat="Education" data-layout="Bold" data-q="apex tutoring tutoring center education centro de tutorías educación">
+      <a class="shot" href="websites/07-education/34-apex-tutoring/index.html" data-demo="34" data-name="Apex Tutoring" aria-label="Abrir la demo en vivo de Apex Tutoring">
+        <img src="thumbs/34.jpg" alt="Vista previa de la web de Apex Tutoring" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#34</span><span class="pill">Atrevido</span></div>
+        <h3>Apex Tutoring</h3>
+        <p class="niche">Centro de tutorías · <span>Educación</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#2563eb"></i><i style="background:#fb923c"></i><i style="background:#fff3e5"></i></span>
+          <span class="fonts">Rubik</span>
+        </div>
+        <p class="feat">★ Planes de precios</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="34" data-name="Apex Tutoring">▶ Demo en vivo</button><a class="btn-files" href="websites/07-education/34-apex-tutoring/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/07-education/34-apex-tutoring/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="7" data-cat="Education" data-layout="Editorial" data-q="harmony music school education escuela de música educación colegio">
+      <a class="shot" href="websites/07-education/35-harmony-music-school/index.html" data-demo="35" data-name="Harmony" aria-label="Abrir la demo en vivo de Harmony">
+        <img src="thumbs/35.jpg" alt="Vista previa de la web de Harmony" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#35</span><span class="pill">Editorial</span></div>
+        <h3>Harmony</h3>
+        <p class="niche">Escuela de música · <span>Educación</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#7c2d12"></i><i style="background:#d6a64a"></i><i style="background:#f2ebe3"></i></span>
+          <span class="fonts">Playfair Display + Jost</span>
+        </div>
+        <p class="feat">★ Horario de clases con pestañas</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="35" data-name="Harmony">▶ Demo en vivo</button><a class="btn-files" href="websites/07-education/35-harmony-music-school/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/07-education/35-harmony-music-school/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="8" data-cat="Creative &amp; Portfolio" data-layout="Split" data-q="lens &amp; light photographer creative &amp; portfolio fotógrafo lens &amp; light creativos y portafolio fotografía">
+      <a class="shot" href="websites/08-creative-portfolio/36-lens-light-photography/index.html" data-demo="36" data-name="Lens &amp; Light" aria-label="Abrir la demo en vivo de Lens &amp; Light">
+        <img src="thumbs/36.jpg" alt="Vista previa de la web de Lens &amp; Light" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#36</span><span class="pill">Dividido</span></div>
+        <h3>Lens &amp; Light</h3>
+        <p class="niche">Fotógrafo · <span>Creativos y portafolio</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#0f172a"></i><i style="background:#f59e0b"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Sora + Inter</span>
+        </div>
+        <p class="feat">★ Galería con filtros + lightbox</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="36" data-name="Lens &amp; Light">▶ Demo en vivo</button><a class="btn-files" href="websites/08-creative-portfolio/36-lens-light-photography/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/08-creative-portfolio/36-lens-light-photography/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="8" data-cat="Creative &amp; Portfolio" data-layout="Editorial" data-q="mara ellis graphic designer portfolio creative &amp; portfolio portafolio de diseñadora gráfica creativos y portafolio">
+      <a class="shot" href="websites/08-creative-portfolio/37-mara-ellis-design-portfolio/index.html" data-demo="37" data-name="Mara Ellis" aria-label="Abrir la demo en vivo de Mara Ellis">
+        <img src="thumbs/37.jpg" alt="Vista previa de la web de Mara Ellis" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#37</span><span class="pill">Editorial</span></div>
+        <h3>Mara Ellis</h3>
+        <p class="niche">Portafolio de diseñadora gráfica · <span>Creativos y portafolio</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#1f1f1f"></i><i style="background:#ff4d2e"></i><i style="background:#f0ebe3"></i></span>
+          <span class="fonts">Fraunces + Inter</span>
+        </div>
+        <p class="feat">★ Galería con filtros + lightbox</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="37" data-name="Mara Ellis">▶ Demo en vivo</button><a class="btn-files" href="websites/08-creative-portfolio/37-mara-ellis-design-portfolio/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/08-creative-portfolio/37-mara-ellis-design-portfolio/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="8" data-cat="Creative &amp; Portfolio" data-layout="Bold" data-q="reelhouse films video production studio creative &amp; portfolio productora de video creativos y portafolio">
+      <a class="shot" href="websites/08-creative-portfolio/38-reelhouse-films/index.html" data-demo="38" data-name="Reelhouse Films" aria-label="Abrir la demo en vivo de Reelhouse Films">
+        <img src="thumbs/38.jpg" alt="Vista previa de la web de Reelhouse Films" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#38</span><span class="pill">Atrevido</span></div>
+        <h3>Reelhouse Films</h3>
+        <p class="niche">Productora de video · <span>Creativos y portafolio</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#e11d48"></i><i style="background:#fde047"></i><i style="background:#fffae6"></i></span>
+          <span class="fonts">Anton + Inter</span>
+        </div>
+        <p class="feat">★ Galería con filtros + lightbox</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="38" data-name="Reelhouse Films">▶ Demo en vivo</button><a class="btn-files" href="websites/08-creative-portfolio/38-reelhouse-films/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/08-creative-portfolio/38-reelhouse-films/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="8" data-cat="Creative &amp; Portfolio" data-layout="Dark Premium" data-q="dj nova musician &amp; dj creative &amp; portfolio músico y dj creativos y portafolio">
+      <a class="shot" href="websites/08-creative-portfolio/39-dj-nova-music-artist/index.html" data-demo="39" data-name="DJ Nova" aria-label="Abrir la demo en vivo de DJ Nova">
+        <img src="thumbs/39.jpg" alt="Vista previa de la web de DJ Nova" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#39</span><span class="pill">Oscuro premium</span></div>
+        <h3>DJ Nova</h3>
+        <p class="niche">Músico y DJ · <span>Creativos y portafolio</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#f0abfc"></i><i style="background:#22d3ee"></i><i style="background:#16131c"></i></span>
+          <span class="fonts">Unbounded + Inter</span>
+        </div>
+        <p class="feat">★ Catálogo / productos / cursos</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="39" data-name="DJ Nova">▶ Demo en vivo</button><a class="btn-files" href="websites/08-creative-portfolio/39-dj-nova-music-artist/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/08-creative-portfolio/39-dj-nova-music-artist/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="8" data-cat="Creative &amp; Portfolio" data-layout="Centered" data-q="sofia rivera content creator &amp; influencer creative &amp; portfolio creadora de contenido e influencer creativos y portafolio">
+      <a class="shot" href="websites/08-creative-portfolio/40-sofia-rivera-creator/index.html" data-demo="40" data-name="Sofia Rivera" aria-label="Abrir la demo en vivo de Sofia Rivera">
+        <img src="thumbs/40.jpg" alt="Vista previa de la web de Sofia Rivera" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#40</span><span class="pill">Centrado</span></div>
+        <h3>Sofia Rivera</h3>
+        <p class="niche">Creadora de contenido e influencer · <span>Creativos y portafolio</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#e85d75"></i><i style="background:#8b5cf6"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Outfit + Inter</span>
+        </div>
+        <p class="feat">★ Planes de precios</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="40" data-name="Sofia Rivera">▶ Demo en vivo</button><a class="btn-files" href="websites/08-creative-portfolio/40-sofia-rivera-creator/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/08-creative-portfolio/40-sofia-rivera-creator/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="9" data-cat="Events &amp; Travel" data-layout="Editorial" data-q="ever after wedding planner events &amp; travel planificadora de bodas eventos y viajes viajes turismo">
+      <a class="shot" href="websites/09-events-travel/41-ever-after-wedding-planner/index.html" data-demo="41" data-name="Ever After" aria-label="Abrir la demo en vivo de Ever After">
+        <img src="thumbs/41.jpg" alt="Vista previa de la web de Ever After" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#41</span><span class="pill">Editorial</span></div>
+        <h3>Ever After</h3>
+        <p class="niche">Planificadora de bodas · <span>Eventos y viajes</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#9d6b53"></i><i style="background:#c9b6a5"></i><i style="background:#f3ede4"></i></span>
+          <span class="fonts">Cormorant Garamond + Jost</span>
+        </div>
+        <p class="feat">★ Planes de precios</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="41" data-name="Ever After">▶ Demo en vivo</button><a class="btn-files" href="websites/09-events-travel/41-ever-after-wedding-planner/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/09-events-travel/41-ever-after-wedding-planner/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="9" data-cat="Events &amp; Travel" data-layout="Centered" data-q="wanderlust travel agency events &amp; travel agencia de viajes eventos y viajes viajes turismo">
+      <a class="shot" href="websites/09-events-travel/42-wanderlust-travel-agency/index.html" data-demo="42" data-name="Wanderlust" aria-label="Abrir la demo en vivo de Wanderlust">
+        <img src="thumbs/42.jpg" alt="Vista previa de la web de Wanderlust" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#42</span><span class="pill">Centrado</span></div>
+        <h3>Wanderlust</h3>
+        <p class="niche">Agencia de viajes · <span>Eventos y viajes</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#0891b2"></i><i style="background:#f97316"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Urbanist</span>
+        </div>
+        <p class="feat">★ Catálogo / productos / cursos</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="42" data-name="Wanderlust">▶ Demo en vivo</button><a class="btn-files" href="websites/09-events-travel/42-wanderlust-travel-agency/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/09-events-travel/42-wanderlust-travel-agency/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="9" data-cat="Events &amp; Travel" data-layout="Split" data-q="casa serena boutique hotel events &amp; travel hotel boutique eventos y viajes viajes turismo">
+      <a class="shot" href="websites/09-events-travel/43-casa-serena-boutique-hotel/index.html" data-demo="43" data-name="Casa Serena" aria-label="Abrir la demo en vivo de Casa Serena">
+        <img src="thumbs/43.jpg" alt="Vista previa de la web de Casa Serena" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#43</span><span class="pill">Dividido</span></div>
+        <h3>Casa Serena</h3>
+        <p class="niche">Hotel boutique · <span>Eventos y viajes</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#7c5c3b"></i><i style="background:#5f8d7c"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">DM Serif Display + DM Sans</span>
+        </div>
+        <p class="feat">★ Catálogo / productos / cursos</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="43" data-name="Casa Serena">▶ Demo en vivo</button><a class="btn-files" href="websites/09-events-travel/43-casa-serena-boutique-hotel/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/09-events-travel/43-casa-serena-boutique-hotel/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="9" data-cat="Events &amp; Travel" data-layout="Bold" data-q="feast &amp; co. catering &amp; events events &amp; travel catering y eventos feast &amp; co. eventos y viajes viajes turismo">
+      <a class="shot" href="websites/09-events-travel/44-feast-co-catering/index.html" data-demo="44" data-name="Feast &amp; Co." aria-label="Abrir la demo en vivo de Feast &amp; Co.">
+        <img src="thumbs/44.jpg" alt="Vista previa de la web de Feast &amp; Co." width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#44</span><span class="pill">Atrevido</span></div>
+        <h3>Feast &amp; Co.</h3>
+        <p class="niche">Catering y eventos · <span>Eventos y viajes</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#16a34a"></i><i style="background:#fb7185"></i><i style="background:#fff0ec"></i></span>
+          <span class="fonts">Lilita One + Nunito</span>
+        </div>
+        <p class="feat">★ Menú / lista de precios con pestañas</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="44" data-name="Feast &amp; Co.">▶ Demo en vivo</button><a class="btn-files" href="websites/09-events-travel/44-feast-co-catering/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/09-events-travel/44-feast-co-catering/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="9" data-cat="Events &amp; Travel" data-layout="Dark Premium" data-q="trailblaze tours &amp; adventures events &amp; travel tours y aventuras eventos y viajes viajes turismo">
+      <a class="shot" href="websites/09-events-travel/45-trailblaze-adventures/index.html" data-demo="45" data-name="Trailblaze" aria-label="Abrir la demo en vivo de Trailblaze">
+        <img src="thumbs/45.jpg" alt="Vista previa de la web de Trailblaze" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#45</span><span class="pill">Oscuro premium</span></div>
+        <h3>Trailblaze</h3>
+        <p class="niche">Tours y aventuras · <span>Eventos y viajes</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#84cc16"></i><i style="background:#f97316"></i><i style="background:#101510"></i></span>
+          <span class="fonts">Oswald + Inter</span>
+        </div>
+        <p class="feat">★ Catálogo / productos / cursos</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="45" data-name="Trailblaze">▶ Demo en vivo</button><a class="btn-files" href="websites/09-events-travel/45-trailblaze-adventures/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/09-events-travel/45-trailblaze-adventures/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="10" data-cat="Automotive &amp; Local Services" data-layout="Bold" data-q="torqueworks auto repair shop automotive &amp; local services taller mecánico automotriz y servicios locales carro auto taller">
+      <a class="shot" href="websites/10-automotive-local-services/46-torqueworks-auto-repair/index.html" data-demo="46" data-name="TorqueWorks" aria-label="Abrir la demo en vivo de TorqueWorks">
+        <img src="thumbs/46.jpg" alt="Vista previa de la web de TorqueWorks" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#46</span><span class="pill">Atrevido</span></div>
+        <h3>TorqueWorks</h3>
+        <p class="niche">Taller mecánico · <span>Automotriz y servicios locales</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#dc2626"></i><i style="background:#facc15"></i><i style="background:#fff9e2"></i></span>
+          <span class="fonts">Archivo Black + Archivo</span>
+        </div>
+        <p class="feat">★ Planes de precios</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="46" data-name="TorqueWorks">▶ Demo en vivo</button><a class="btn-files" href="websites/10-automotive-local-services/46-torqueworks-auto-repair/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/10-automotive-local-services/46-torqueworks-auto-repair/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="10" data-cat="Automotive &amp; Local Services" data-layout="Dark Premium" data-q="prestige motors car dealership automotive &amp; local services concesionario de autos automotriz y servicios locales carro auto taller">
+      <a class="shot" href="websites/10-automotive-local-services/47-prestige-motors-dealership/index.html" data-demo="47" data-name="Prestige Motors" aria-label="Abrir la demo en vivo de Prestige Motors">
+        <img src="thumbs/47.jpg" alt="Vista previa de la web de Prestige Motors" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#47</span><span class="pill">Oscuro premium</span></div>
+        <h3>Prestige Motors</h3>
+        <p class="niche">Concesionario de autos · <span>Automotriz y servicios locales</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#38bdf8"></i><i style="background:#e2e8f0"></i><i style="background:#0c141c"></i></span>
+          <span class="fonts">Syne + Inter</span>
+        </div>
+        <p class="feat">★ Catálogo / productos / cursos</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="47" data-name="Prestige Motors">▶ Demo en vivo</button><a class="btn-files" href="websites/10-automotive-local-services/47-prestige-motors-dealership/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/10-automotive-local-services/47-prestige-motors-dealership/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="10" data-cat="Automotive &amp; Local Services" data-layout="Centered" data-q="sparkle clean cleaning services automotive &amp; local services servicios de limpieza automotriz y servicios locales carro auto taller limpieza">
+      <a class="shot" href="websites/10-automotive-local-services/48-sparkle-clean-services/index.html" data-demo="48" data-name="Sparkle Clean" aria-label="Abrir la demo en vivo de Sparkle Clean">
+        <img src="thumbs/48.jpg" alt="Vista previa de la web de Sparkle Clean" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#48</span><span class="pill">Centrado</span></div>
+        <h3>Sparkle Clean</h3>
+        <p class="niche">Servicios de limpieza · <span>Automotriz y servicios locales</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#0ea5e9"></i><i style="background:#a3e635"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Quicksand + Nunito</span>
+        </div>
+        <p class="feat">★ Planes de precios</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="48" data-name="Sparkle Clean">▶ Demo en vivo</button><a class="btn-files" href="websites/10-automotive-local-services/48-sparkle-clean-services/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/10-automotive-local-services/48-sparkle-clean-services/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="10" data-cat="Automotive &amp; Local Services" data-layout="Split" data-q="swiftmove moving company automotive &amp; local services empresa de mudanzas automotriz y servicios locales carro auto taller mudanza">
+      <a class="shot" href="websites/10-automotive-local-services/49-swiftmove-moving-company/index.html" data-demo="49" data-name="SwiftMove" aria-label="Abrir la demo en vivo de SwiftMove">
+        <img src="thumbs/49.jpg" alt="Vista previa de la web de SwiftMove" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#49</span><span class="pill">Dividido</span></div>
+        <h3>SwiftMove</h3>
+        <p class="niche">Empresa de mudanzas · <span>Automotriz y servicios locales</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#ea580c"></i><i style="background:#2563eb"></i><i style="background:#ffffff"></i></span>
+          <span class="fonts">Poppins + Inter</span>
+        </div>
+        <p class="feat">★ Proceso paso a paso</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="49" data-name="SwiftMove">▶ Demo en vivo</button><a class="btn-files" href="websites/10-automotive-local-services/49-swiftmove-moving-company/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/10-automotive-local-services/49-swiftmove-moving-company/</code>
+      </div>
+    </article>
+    <article class="site" data-ci="10" data-cat="Automotive &amp; Local Services" data-layout="Editorial" data-q="happy paws veterinary &amp; pet grooming automotive &amp; local services veterinaria y peluquería canina automotriz y servicios locales veterinario mascotas carro auto taller">
+      <a class="shot" href="websites/10-automotive-local-services/50-happy-paws-vet-grooming/index.html" data-demo="50" data-name="Happy Paws" aria-label="Abrir la demo en vivo de Happy Paws">
+        <img src="thumbs/50.jpg" alt="Vista previa de la web de Happy Paws" width="640" height="400" loading="lazy" decoding="async">
+        <span class="open">Abrir demo en vivo ↗</span>
+      </a>
+      <div class="info">
+        <div class="row"><span class="num">#50</span><span class="pill">Editorial</span></div>
+        <h3>Happy Paws</h3>
+        <p class="niche">Veterinaria y peluquería canina · <span>Automotriz y servicios locales</span></p>
+        <div class="row meta">
+          <span class="sw"><i style="background:#0f766e"></i><i style="background:#f59e0b"></i><i style="background:#efede5"></i></span>
+          <span class="fonts">Fraunces + Nunito</span>
+        </div>
+        <p class="feat">★ Miembros del equipo</p>
+        <div class="actions"><button type="button" class="btn-demo" data-demo="50" data-name="Happy Paws">▶ Demo en vivo</button><a class="btn-files" href="websites/10-automotive-local-services/50-happy-paws-vet-grooming/index.html" target="_blank" rel="noopener">Abrir desde la carpeta</a></div>
+        <code>websites/10-automotive-local-services/50-happy-paws-vet-grooming/</code>
+      </div>
+    </article>
+  </div>
+  <p class="empty" id="empty">No hay webs que coincidan con tus filtros.</p>
+</div></main>
+<footer><div class="wrap"><span>Pack de 50 Páginas Web Premium · © ViRav Studio</span><span>Soporte: virav.soporte@gmail.com</span></div></footer>
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Demo en vivo">
+  <div class="vbar"><b id="vname">Demo</b>
+    <button type="button" class="dev on" data-dev="desktop">Computadora</button><button type="button" class="dev" data-dev="phone">Teléfono</button>
+    <button type="button" id="vtab">Nueva pestaña ↗</button><button type="button" class="x" id="vclose" aria-label="Cerrar">✕</button></div>
+  <div class="vstage" id="vstage"></div>
+</div>
+
+<script type="text/plain" id="demo-anchors">
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();var id=a.getAttribute('href').slice(1);if(!id){window.scrollTo({top:0,behavior:'smooth'});return;}var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});});
+</script>
+<script>
+(function(){
+  /* ---- Live demo viewer: demos are embedded in this file, so they work on any device ---- */
+  var cache={}, common=null, js=null, cur=null;
+  var ANCH=document.getElementById('demo-anchors').textContent;
+  function txt(id){return JSON.parse(document.getElementById(id).textContent);}
+  function build(n){
+    if(cache[n])return cache[n];
+    if(common===null){common=txt('demo-common');js=txt('demo-js');}
+    var h=txt('demo-'+n).split('@@COMMON@@').join(common).split('@@JS@@').join(js).split('@@ANCHORS@@').join(ANCH);
+    return cache[n]=h;
+  }
+  var viewer=document.getElementById('viewer'),stage=document.getElementById('vstage');
+  function open(n,name){
+    cur=n; document.getElementById('vname').textContent=name+' — demo en vivo';
+    stage.innerHTML=''; var f=document.createElement('iframe'); f.setAttribute('title',name+' demo');
+    f.src='demos/'+n+'.html'; stage.appendChild(f);
+    viewer.classList.add('is-open'); document.body.classList.add('lock');
+    try{history.pushState({demo:n},'');}catch(e){}
+  }
+  function close(fromPop){
+    if(!viewer.classList.contains('is-open'))return;
+    viewer.classList.remove('is-open'); document.body.classList.remove('lock'); stage.innerHTML=''; cur=null;
+    if(!fromPop){try{history.back();}catch(e){}}
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target.closest&&e.target.closest('[data-demo]'); if(!t)return;
+    e.preventDefault(); open(t.getAttribute('data-demo'),t.getAttribute('data-name'));
+  });
+  document.getElementById('vclose').addEventListener('click',function(){close(false)});
+  window.addEventListener('popstate',function(){close(true)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close(false)});
+  [].forEach.call(document.querySelectorAll('.dev'),function(b){b.addEventListener('click',function(){
+    [].forEach.call(document.querySelectorAll('.dev'),function(x){x.classList.toggle('on',x===b)});
+    stage.classList.toggle('phone',b.getAttribute('data-dev')==='phone');})});
+  document.getElementById('vtab').addEventListener('click',function(){
+    if(!cur)return;
+    try{var u=URL.createObjectURL(new Blob([build(cur)],{type:'text/html'}));var w=window.open(u,'_blank');if(!w)location.href=u;}catch(e){}
+  });
+})();
+</script>
+<script>
+(function(){
+  var cat='all',lay='all',q='',t;
+  var sites=Array.prototype.slice.call(document.querySelectorAll('.site'));
+  var radios=Array.prototype.slice.call(document.querySelectorAll('.fr'));
+  function apply(){
+    var n=0;
+    for(var i=0;i<sites.length;i++){var s=sites[i];
+      var ok=(lay==='all'||s.getAttribute('data-layout')===lay)&&(!q||s.getAttribute('data-q').indexOf(q)>-1);
+      s.classList.toggle('hide',!ok); if(ok&&(cat==='all'||s.getAttribute('data-cat')===cat))n++;}
+    document.getElementById('count').textContent='Mostrando '+n+' web'+(n===1?'':'s');
+    document.getElementById('empty').style.display=n?'none':'block';
+  }
+  radios.forEach(function(r){r.addEventListener('change',function(){
+    cat=r.value;apply();
+    var c=document.querySelector('label[for="'+r.id+'"]');
+    if(c&&c.scrollIntoView)c.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+    var g=document.getElementById('grid');var top=g.getBoundingClientRect().top+window.pageYOffset-140;
+    if(window.pageYOffset>top)window.scrollTo({top:top,behavior:'smooth'});
+  })});
+  document.getElementById('layout').addEventListener('change',function(e){lay=e.target.value;apply();});
+  document.getElementById('q').addEventListener('input',function(e){clearTimeout(t);var v=e.target.value;t=setTimeout(function(){q=v.trim().toLowerCase();apply();},120);});
+})();
+</script>
+</body></html>

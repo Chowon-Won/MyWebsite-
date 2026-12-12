@@ -18,6 +18,18 @@ window.PRODUCTS = [
     ds24: "786926"
   },
   {
+    slug: "50-paginas-web",
+    name: "Pack de 50 Páginas Web Premium (Español)",
+    tagline: "50 páginas web responsivas en español para 10 industrias, con demos en vivo, guías y licencia comercial.",
+    price: "47.00",
+    category: "Website templates",
+    badge: "Español",
+    image: "products/50-paginas-web/img/card.png",
+    url: "products/50-paginas-web/",
+    ds24: "",
+    hotmart: ""   /* <- pega aquí el link de pago de Hotmart, ej. "https://pay.hotmart.com/A12345678B" */
+  },
+  {
     slug: "home-strong",
     name: "Home Strong: 30-Day Home Workout Plan",
     tagline: "A 30-day, no-equipment home workout plan with 16 exercises shown in photos, 3 workouts and a printable tracker.",
