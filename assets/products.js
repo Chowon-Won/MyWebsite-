@@ -27,7 +27,7 @@ window.PRODUCTS = [
     image: "products/50-paginas-web/img/card.png",
     url: "products/50-paginas-web/",
     ds24: "",
-    hotmart: ""   /* <- pega aquí el link de pago de Hotmart, ej. "https://pay.hotmart.com/A12345678B" */
+    hotmart: "https://pay.hotmart.com/U108919689V"
   },
   {
     slug: "home-strong",
